@@ -1,0 +1,76 @@
+product_id,nombre_producto,categoria,subcategoria,marca,tamano_g,calorias_por_100g,es_saludable,precio_lista_usd,banda_precio
+1000,Snacko Papas clásicas 45g,Chips,Papas clásicas,Snacko,45,540,False,1.11,Medio
+1001,CrunchWave Papas clásicas 30g,Chips,Papas clásicas,CrunchWave,30,540,False,0.89,Bajo
+1002,VivaBite Papas clásicas 75g,Chips,Papas clásicas,VivaBite,75,540,False,2.08,Alto
+1003,NutriGo Papas clásicas 60g,Chips,Papas clásicas,NutriGo,60,540,False,1.6,Alto
+1004,ZestFizz Papas clásicas 60g,Chips,Papas clásicas,ZestFizz,60,540,False,1.37,Medio
+1005,Snacko Chips de maíz 50g,Chips,Chips de maíz,Snacko,50,540,False,1.15,Medio
+1006,CrunchWave Chips de maíz 45g,Chips,Chips de maíz,CrunchWave,45,540,False,0.99,Bajo
+1007,VivaBite Chips de maíz 150g,Chips,Chips de maíz,VivaBite,150,540,False,4.33,Premium
+1008,NutriGo Chips de maíz 45g,Chips,Chips de maíz,NutriGo,45,540,False,1.2,Medio
+1009,ZestFizz Chips de maíz 100g,Chips,Chips de maíz,ZestFizz,100,540,False,2.75,Premium
+1010,Snacko Chips de pita 30g,Chips,Chips de pita,Snacko,30,540,False,0.65,Bajo
+1011,CrunchWave Chips de pita 30g,Chips,Chips de pita,CrunchWave,30,540,False,0.89,Bajo
+1012,VivaBite Chips de pita 45g,Chips,Chips de pita,VivaBite,45,540,False,1.29,Medio
+1013,NutriGo Chips de pita 60g,Chips,Chips de pita,NutriGo,60,540,False,1.4,Medio
+1014,ZestFizz Chips de pita 60g,Chips,Chips de pita,ZestFizz,60,540,False,1.39,Medio
+1015,Snacko Galleta de chocolate 150g,Galletas,Galleta de chocolate,Snacko,150,480,False,3.18,Premium
+1016,CrunchWave Galleta de chocolate 30g,Galletas,Galleta de chocolate,CrunchWave,30,480,False,0.66,Bajo
+1017,VivaBite Galleta de chocolate 150g,Galletas,Galleta de chocolate,VivaBite,150,480,False,3.58,Premium
+1018,NutriGo Galleta de chocolate 60g,Galletas,Galleta de chocolate,NutriGo,60,480,False,1.39,Medio
+1019,ZestFizz Galleta de chocolate 150g,Galletas,Galleta de chocolate,ZestFizz,150,480,False,3.31,Premium
+1020,Snacko Galleta de avena 100g,Galletas,Galleta de avena,Snacko,100,480,False,2.45,Alto
+1021,CrunchWave Galleta de avena 60g,Galletas,Galleta de avena,CrunchWave,60,480,False,1.25,Medio
+1022,VivaBite Galleta de avena 120g,Galletas,Galleta de avena,VivaBite,120,480,False,2.65,Premium
+1023,NutriGo Galleta de avena 75g,Galletas,Galleta de avena,NutriGo,75,480,False,1.7,Alto
+1024,ZestFizz Galleta de avena 30g,Galletas,Galleta de avena,ZestFizz,30,480,False,0.7,Bajo
+1025,Snacko Crackers salados 50g,Galletas,Crackers salados,Snacko,50,480,False,1.29,Medio
+1026,CrunchWave Crackers salados 100g,Galletas,Crackers salados,CrunchWave,100,480,False,2.13,Alto
+1027,VivaBite Crackers salados 90g,Galletas,Crackers salados,VivaBite,90,480,False,2.14,Alto
+1028,NutriGo Crackers salados 75g,Galletas,Crackers salados,NutriGo,75,480,False,1.83,Alto
+1029,ZestFizz Crackers salados 50g,Galletas,Crackers salados,ZestFizz,50,480,False,1.01,Medio
+1030,Snacko Barra de granola 60g,Barras,Barra de granola,Snacko,60,420,True,2.0,Alto
+1031,CrunchWave Barra de granola 90g,Barras,Barra de granola,CrunchWave,90,420,True,2.59,Premium
+1032,VivaBite Barra de granola 45g,Barras,Barra de granola,VivaBite,45,420,True,1.25,Medio
+1033,NutriGo Barra de granola 45g,Barras,Barra de granola,NutriGo,45,420,True,1.66,Alto
+1034,ZestFizz Barra de granola 100g,Barras,Barra de granola,ZestFizz,100,420,True,3.71,Premium
+1035,Snacko Barra proteica 45g,Barras,Barra proteica,Snacko,45,420,True,1.6,Alto
+1036,CrunchWave Barra proteica 90g,Barras,Barra proteica,CrunchWave,90,420,True,2.72,Premium
+1037,VivaBite Barra proteica 90g,Barras,Barra proteica,VivaBite,90,420,True,2.52,Premium
+1038,NutriGo Barra proteica 75g,Barras,Barra proteica,NutriGo,75,420,True,2.56,Premium
+1039,ZestFizz Barra proteica 30g,Barras,Barra proteica,ZestFizz,30,420,True,0.95,Bajo
+1040,Snacko Barra de cereal 120g,Barras,Barra de cereal,Snacko,120,420,True,3.39,Premium
+1041,CrunchWave Barra de cereal 150g,Barras,Barra de cereal,CrunchWave,150,420,True,4.83,Premium
+1042,VivaBite Barra de cereal 45g,Barras,Barra de cereal,VivaBite,45,420,True,1.23,Medio
+1043,NutriGo Barra de cereal 100g,Barras,Barra de cereal,NutriGo,100,420,True,3.65,Premium
+1044,ZestFizz Barra de cereal 45g,Barras,Barra de cereal,ZestFizz,45,420,True,1.34,Medio
+1045,Snacko Almendras tostadas 150g,Frutos secos,Almendras tostadas,Snacko,150,610,False,6.79,Premium
+1046,CrunchWave Almendras tostadas 75g,Frutos secos,Almendras tostadas,CrunchWave,75,610,False,3.03,Premium
+1047,VivaBite Almendras tostadas 90g,Frutos secos,Almendras tostadas,VivaBite,90,610,False,3.9,Premium
+1048,NutriGo Almendras tostadas 60g,Frutos secos,Almendras tostadas,NutriGo,60,610,False,2.62,Premium
+1049,ZestFizz Almendras tostadas 45g,Frutos secos,Almendras tostadas,ZestFizz,45,610,False,1.74,Alto
+1050,Snacko Mix frutos secos 30g,Frutos secos,Mix frutos secos,Snacko,30,610,False,1.49,Medio
+1051,CrunchWave Mix frutos secos 60g,Frutos secos,Mix frutos secos,CrunchWave,60,610,False,2.81,Premium
+1052,VivaBite Mix frutos secos 75g,Frutos secos,Mix frutos secos,VivaBite,75,610,False,3.69,Premium
+1053,NutriGo Mix frutos secos 45g,Frutos secos,Mix frutos secos,NutriGo,45,610,False,2.18,Alto
+1054,ZestFizz Mix frutos secos 60g,Frutos secos,Mix frutos secos,ZestFizz,60,610,False,2.66,Premium
+1055,Snacko Cacahuates salados 45g,Frutos secos,Cacahuates salados,Snacko,45,610,False,2.2,Alto
+1056,CrunchWave Cacahuates salados 100g,Frutos secos,Cacahuates salados,CrunchWave,100,610,False,3.72,Premium
+1057,VivaBite Cacahuates salados 75g,Frutos secos,Cacahuates salados,VivaBite,75,610,False,2.91,Premium
+1058,NutriGo Cacahuates salados 120g,Frutos secos,Cacahuates salados,NutriGo,120,610,False,4.4,Premium
+1059,ZestFizz Cacahuates salados 90g,Frutos secos,Cacahuates salados,ZestFizz,90,610,False,3.65,Premium
+1060,Snacko Agua saborizada 50g,Bebidas,Agua saborizada,Snacko,50,45,True,1.35,Medio
+1061,CrunchWave Agua saborizada 90g,Bebidas,Agua saborizada,CrunchWave,90,45,False,2.33,Alto
+1062,VivaBite Agua saborizada 90g,Bebidas,Agua saborizada,VivaBite,90,45,False,2.78,Premium
+1063,NutriGo Agua saborizada 60g,Bebidas,Agua saborizada,NutriGo,60,45,False,1.6,Alto
+1064,ZestFizz Agua saborizada 75g,Bebidas,Agua saborizada,ZestFizz,75,45,False,1.95,Alto
+1065,Snacko Té helado 45g,Bebidas,Té helado,Snacko,45,45,True,1.28,Medio
+1066,CrunchWave Té helado 50g,Bebidas,Té helado,CrunchWave,50,45,True,1.23,Medio
+1067,VivaBite Té helado 150g,Bebidas,Té helado,VivaBite,150,45,False,4.6,Premium
+1068,NutriGo Té helado 60g,Bebidas,Té helado,NutriGo,60,45,False,1.44,Medio
+1069,ZestFizz Té helado 50g,Bebidas,Té helado,ZestFizz,50,45,True,1.62,Alto
+1070,Snacko Energética 120g,Bebidas,Energética,Snacko,120,45,False,3.65,Premium
+1071,CrunchWave Energética 100g,Bebidas,Energética,CrunchWave,100,45,False,2.52,Premium
+1072,VivaBite Energética 75g,Bebidas,Energética,VivaBite,75,45,False,1.76,Alto
+1073,NutriGo Energética 150g,Bebidas,Energética,NutriGo,150,45,False,4.62,Premium
+1074,ZestFizz Energética 60g,Bebidas,Energética,ZestFizz,60,45,False,1.79,Alto

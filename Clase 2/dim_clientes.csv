@@ -1,0 +1,601 @@
+cliente_id,nombre_cliente,tipo_cliente,segmento,canal_preferente,pais,region,ciudad,fecha_alta,ingresos_anuales_est_usd,tamano_cliente
+5000,Comercial Global SPA,Supermercado,Mid-Market,Distribuidor,New Zealand,APAC,Christchurch,2024-12-01,265377,Micro/Pequeña
+5001,Súper Premier SPA,Convenience,Mid-Market,E-commerce,United Kingdom,EMEA,London,2022-10-30,183784,Micro/Pequeña
+5002,Alimentos Atlántico BV,Convenience,Mid-Market,E-commerce,Australia,APAC,Perth,2023-07-29,116375,Micro/Pequeña
+5003,Delicias Express SL,HORECA,SMB,Retail,Japan,APAC,Yokohama,2020-11-29,142919,Micro/Pequeña
+5004,Distribuidora Estrella S.A.S.,HORECA,Mid-Market,Retail,Peru,AMERICAS,Arequipa,2023-11-02,291955,Micro/Pequeña
+5005,Mercados Express Pty Ltd,E-commerce,SMB,Directo,Argentina,AMERICAS,Córdoba,2024-01-12,200304,Micro/Pequeña
+5006,Distribuidora Select GmbH,HORECA,Enterprise,Directo,China,APAC,Shenzhen,2023-12-13,209604,Micro/Pequeña
+5007,Mercados Pacífico Pty Ltd,Supermercado,Mid-Market,E-commerce,Australia,APAC,Brisbane,2023-04-29,477646,Micro/Pequeña
+5008,Cadenas Andes GmbH,HORECA,SMB,Distribuidor,United States,AMERICAS,Chicago,2025-02-21,123124,Micro/Pequeña
+5009,Alimentos Global Ltd.,HORECA,SMB,Distribuidor,Australia,APAC,Adelaide,2021-05-01,155966,Micro/Pequeña
+5010,Mayorista Estrella S.A.S.,Supermercado,Mid-Market,E-commerce,Japan,APAC,Fukuoka,2022-03-31,173551,Micro/Pequeña
+5011,Súper Fresco S.A.S.,Convenience,Enterprise,Directo,Spain,EMEA,Valencia,2021-10-16,40485,Micro/Pequeña
+5012,Alimentos Premier BV,Supermercado,Mid-Market,Distribuidor,Mexico,AMERICAS,Puebla,2021-02-10,93668,Micro/Pequeña
+5013,Súper Select LLC,HORECA,SMB,Retail,Chile,AMERICAS,Concepción,2020-12-28,273921,Micro/Pequeña
+5014,Mayorista Select Pty Ltd,E-commerce,Mid-Market,E-commerce,Singapore,APAC,Singapore,2024-02-16,58286,Micro/Pequeña
+5015,Grupo Estrella BV,Convenience,SMB,Directo,Brazil,AMERICAS,Rio de Janeiro,2023-07-13,304017,Micro/Pequeña
+5016,Distribuidora Estrella LLC,Convenience,Mid-Market,Directo,Peru,AMERICAS,Chiclayo,2021-05-20,319288,Micro/Pequeña
+5017,Cadenas Atlántico GmbH,Mayorista,SMB,Directo,Mexico,AMERICAS,Ciudad de México,2021-12-14,140535,Micro/Pequeña
+5018,Delicias Fresco Pty Ltd,Convenience,SMB,Distribuidor,New Zealand,APAC,Hamilton,2025-03-10,135993,Micro/Pequeña
+5019,Distribuidora Andes SPA,E-commerce,SMB,Distribuidor,Peru,AMERICAS,Cusco,2023-12-28,125809,Micro/Pequeña
+5020,Comercial Andes S.A.,E-commerce,SMB,Retail,Spain,EMEA,Seville,2022-03-13,163338,Micro/Pequeña
+5021,Súper Atlántico BV,Supermercado,SMB,Distribuidor,Italy,EMEA,Naples,2021-01-19,138107,Micro/Pequeña
+5022,Tiendas Premier LLC,E-commerce,Mid-Market,Distribuidor,South Africa,EMEA,Cape Town,2022-04-07,223475,Micro/Pequeña
+5023,Comercial Select S.A.,HORECA,SMB,Directo,Mexico,AMERICAS,Puebla,2021-03-29,144893,Micro/Pequeña
+5024,Mayorista Premier LLC,Convenience,SMB,Retail,Mexico,AMERICAS,Guadalajara,2021-01-04,194908,Micro/Pequeña
+5025,Comercial Express GmbH,Convenience,Enterprise,Retail,Italy,EMEA,Rome,2021-07-05,154490,Micro/Pequeña
+5026,Alimentos Atlántico GmbH,E-commerce,Mid-Market,Retail,South Africa,EMEA,Durban,2021-11-05,76820,Micro/Pequeña
+5027,Grupo Estrella S.A.,HORECA,SMB,Directo,Colombia,AMERICAS,Bogotá,2025-05-26,81242,Micro/Pequeña
+5028,Comercial Select S.A.S.,HORECA,Enterprise,Distribuidor,South Korea,APAC,Daegu,2025-02-08,142250,Micro/Pequeña
+5029,Súper Express S.A.S.,HORECA,SMB,Directo,Chile,AMERICAS,Santiago,2021-01-12,201004,Micro/Pequeña
+5030,Delicias Andes SPA,HORECA,SMB,Directo,South Korea,APAC,Busan,2020-12-17,278481,Micro/Pequeña
+5031,Tiendas Atlántico SL,HORECA,Mid-Market,E-commerce,New Zealand,APAC,Tauranga,2025-05-16,72776,Micro/Pequeña
+5032,Tiendas Premier SL,E-commerce,SMB,Distribuidor,Peru,AMERICAS,Trujillo,2024-11-26,434502,Micro/Pequeña
+5033,Distribuidora Select LLC,E-commerce,Mid-Market,Directo,Mexico,AMERICAS,Ciudad de México,2021-07-04,61004,Micro/Pequeña
+5034,Distribuidora Atlántico SL,Convenience,SMB,E-commerce,China,APAC,Shenzhen,2024-01-16,165987,Micro/Pequeña
+5035,Delicias Select S.A.,E-commerce,Mid-Market,E-commerce,Germany,EMEA,Munich,2020-10-17,70406,Micro/Pequeña
+5036,Alimentos Sabores S.A.S.,Mayorista,SMB,Directo,New Zealand,APAC,Tauranga,2023-02-04,269060,Micro/Pequeña
+5037,Tiendas Fresco LLC,Convenience,Mid-Market,E-commerce,Brazil,AMERICAS,Curitiba,2022-07-02,83614,Micro/Pequeña
+5038,Cadenas Premier GmbH,Convenience,Mid-Market,E-commerce,Singapore,APAC,Singapore,2024-05-15,85511,Micro/Pequeña
+5039,Comercial Estrella SL,E-commerce,Enterprise,E-commerce,Canada,AMERICAS,Toronto,2023-12-15,481640,Micro/Pequeña
+5040,Cadenas Express BV,Convenience,Mid-Market,Retail,Argentina,AMERICAS,Rosario,2024-05-31,187954,Micro/Pequeña
+5041,Cadenas Estrella SL,Supermercado,Mid-Market,Distribuidor,United States,AMERICAS,New York,2024-12-27,59252,Micro/Pequeña
+5042,Alimentos Estrella GmbH,Convenience,Mid-Market,Retail,South Korea,APAC,Daejeon,2024-10-05,164246,Micro/Pequeña
+5043,Súper Andes SL,Mayorista,SMB,Distribuidor,Spain,EMEA,Madrid,2023-04-03,212020,Micro/Pequeña
+5044,Súper Pacífico Ltd.,HORECA,SMB,Distribuidor,Japan,APAC,Nagoya,2021-02-13,327859,Micro/Pequeña
+5045,Mercados Atlántico GmbH,Convenience,SMB,E-commerce,Netherlands,EMEA,Amsterdam,2022-04-08,181080,Micro/Pequeña
+5046,Mayorista Atlántico LLC,E-commerce,SMB,Directo,Chile,AMERICAS,Santiago,2023-06-23,175623,Micro/Pequeña
+5047,Súper Estrella LLC,Mayorista,SMB,Distribuidor,South Africa,EMEA,Durban,2021-01-23,175261,Micro/Pequeña
+5048,Tiendas Global BV,Mayorista,Mid-Market,Directo,Italy,EMEA,Naples,2024-02-07,295906,Micro/Pequeña
+5049,Distribuidora Sabores Ltd.,Mayorista,SMB,Directo,Italy,EMEA,Bologna,2021-08-11,569216,Micro/Pequeña
+5050,Delicias Express SL,Supermercado,Mid-Market,Directo,South Korea,APAC,Incheon,2023-03-17,183943,Micro/Pequeña
+5051,Mercados Fresco LLC,E-commerce,Mid-Market,Directo,Indonesia,APAC,Bandung,2020-12-07,69438,Micro/Pequeña
+5052,Cadenas Select LLC,E-commerce,Enterprise,Directo,United Kingdom,EMEA,London,2025-04-08,162202,Micro/Pequeña
+5053,Delicias Global S.A.S.,Supermercado,SMB,E-commerce,Spain,EMEA,Seville,2021-07-11,124451,Micro/Pequeña
+5054,Mercados Global SPA,HORECA,Mid-Market,E-commerce,Indonesia,APAC,Bandung,2022-07-15,83122,Micro/Pequeña
+5055,Súper Express SPA,HORECA,SMB,Distribuidor,Singapore,APAC,Singapore,2023-02-04,352727,Micro/Pequeña
+5056,Mercados Select S.A.,HORECA,SMB,E-commerce,New Zealand,APAC,Wellington,2021-11-17,237453,Micro/Pequeña
+5057,Delicias Fresco SL,Convenience,Enterprise,Retail,Germany,EMEA,Hamburg,2024-03-02,57022,Micro/Pequeña
+5058,Cadenas Premier Ltd.,E-commerce,Mid-Market,Distribuidor,South Africa,EMEA,Pretoria,2022-02-17,41962,Micro/Pequeña
+5059,Distribuidora Atlántico GmbH,Mayorista,Mid-Market,E-commerce,New Zealand,APAC,Auckland,2023-04-21,89935,Micro/Pequeña
+5060,Comercial Atlántico Pty Ltd,Convenience,SMB,Directo,Peru,AMERICAS,Arequipa,2024-06-20,162220,Micro/Pequeña
+5061,Delicias Atlántico SPA,E-commerce,SMB,Retail,India,APAC,Mumbai,2022-05-19,54199,Micro/Pequeña
+5062,Comercial Andes SPA,Convenience,Mid-Market,Distribuidor,United Arab Emirates,EMEA,Ajman,2025-08-30,161440,Micro/Pequeña
+5063,Comercial Select LLC,HORECA,SMB,Retail,Peru,AMERICAS,Arequipa,2024-04-16,185984,Micro/Pequeña
+5064,Cadenas Select SL,Convenience,SMB,Retail,Brazil,AMERICAS,Brasília,2020-11-12,148847,Micro/Pequeña
+5065,Cadenas Premier Ltd.,HORECA,SMB,Retail,South Africa,EMEA,Port Elizabeth,2024-01-18,206718,Micro/Pequeña
+5066,Súper Sabores BV,E-commerce,Enterprise,E-commerce,Indonesia,APAC,Medan,2022-12-28,139773,Micro/Pequeña
+5067,Distribuidora Sabores LLC,Mayorista,SMB,Retail,United Arab Emirates,EMEA,Abu Dhabi,2022-06-19,116695,Micro/Pequeña
+5068,Alimentos Pacífico LLC,Mayorista,SMB,Directo,United Kingdom,EMEA,Birmingham,2025-05-11,63641,Micro/Pequeña
+5069,Mercados Express SL,Convenience,Mid-Market,Directo,Italy,EMEA,Milan,2022-01-08,52303,Micro/Pequeña
+5070,Súper Express SPA,E-commerce,SMB,Directo,Japan,APAC,Nagoya,2023-12-30,169523,Micro/Pequeña
+5071,Mayorista Estrella SL,HORECA,Mid-Market,Retail,South Korea,APAC,Seoul,2023-07-24,73124,Micro/Pequeña
+5072,Mayorista Atlántico GmbH,E-commerce,Mid-Market,Distribuidor,Germany,EMEA,Frankfurt,2021-10-30,83174,Micro/Pequeña
+5073,Grupo Express Ltd.,Supermercado,SMB,Retail,Netherlands,EMEA,Eindhoven,2023-08-19,428224,Micro/Pequeña
+5074,Mercados Fresco S.A.,HORECA,SMB,Directo,South Africa,EMEA,Cape Town,2023-03-10,97434,Micro/Pequeña
+5075,Alimentos Estrella GmbH,Convenience,SMB,Retail,Mexico,AMERICAS,Puebla,2025-08-11,186603,Micro/Pequeña
+5076,Grupo Global SPA,Convenience,Mid-Market,Retail,Italy,EMEA,Naples,2024-10-30,144970,Micro/Pequeña
+5077,Mayorista Estrella BV,Mayorista,SMB,Directo,United Kingdom,EMEA,Leeds,2024-06-02,100607,Micro/Pequeña
+5078,Comercial Estrella LLC,Convenience,SMB,Directo,Canada,AMERICAS,Montreal,2021-12-08,182684,Micro/Pequeña
+5079,Súper Pacífico Pty Ltd,HORECA,SMB,Distribuidor,Colombia,AMERICAS,Bogotá,2021-01-31,89397,Micro/Pequeña
+5080,Mayorista Sabores SL,HORECA,SMB,Distribuidor,New Zealand,APAC,Auckland,2022-05-21,263124,Micro/Pequeña
+5081,Alimentos Sabores S.A.S.,HORECA,SMB,Directo,Chile,AMERICAS,Antofagasta,2021-01-04,52633,Micro/Pequeña
+5082,Mercados Atlántico S.A.S.,Mayorista,SMB,Retail,South Korea,APAC,Seoul,2022-10-04,40373,Micro/Pequeña
+5083,Delicias Andes S.A.,Supermercado,Mid-Market,E-commerce,South Korea,APAC,Busan,2021-05-04,219304,Micro/Pequeña
+5084,Distribuidora Select SL,E-commerce,SMB,E-commerce,Spain,EMEA,Bilbao,2025-09-11,379754,Micro/Pequeña
+5085,Mercados Global Pty Ltd,E-commerce,SMB,Directo,United States,AMERICAS,Houston,2021-12-12,146405,Micro/Pequeña
+5086,Cadenas Sabores BV,E-commerce,SMB,Distribuidor,Singapore,APAC,Singapore,2023-06-16,150989,Micro/Pequeña
+5087,Grupo Atlántico S.A.S.,E-commerce,SMB,E-commerce,United Arab Emirates,EMEA,Ajman,2022-09-30,115803,Micro/Pequeña
+5088,Delicias Fresco SPA,Convenience,SMB,Retail,United Kingdom,EMEA,Leeds,2023-09-06,566313,Micro/Pequeña
+5089,Alimentos Premier LLC,E-commerce,SMB,E-commerce,France,EMEA,Paris,2023-12-22,101296,Micro/Pequeña
+5090,Delicias Sabores BV,Mayorista,SMB,E-commerce,Spain,EMEA,Valencia,2023-07-07,130151,Micro/Pequeña
+5091,Súper Express Pty Ltd,Convenience,SMB,Directo,United States,AMERICAS,Miami,2022-04-04,141035,Micro/Pequeña
+5092,Mayorista Estrella S.A.S.,E-commerce,SMB,Retail,Japan,APAC,Osaka,2022-02-28,725233,Micro/Pequeña
+5093,Tiendas Fresco SL,E-commerce,SMB,Distribuidor,Germany,EMEA,Munich,2023-05-09,190764,Micro/Pequeña
+5094,Mercados Select SL,HORECA,SMB,E-commerce,United Arab Emirates,EMEA,Al Ain,2022-09-12,71075,Micro/Pequeña
+5095,Tiendas Atlántico S.A.S.,Mayorista,SMB,E-commerce,Spain,EMEA,Seville,2022-02-15,191047,Micro/Pequeña
+5096,Cadenas Pacífico LLC,Mayorista,SMB,Directo,Indonesia,APAC,Surabaya,2022-09-19,133725,Micro/Pequeña
+5097,Distribuidora Atlántico GmbH,Mayorista,Enterprise,E-commerce,Colombia,AMERICAS,Barranquilla,2024-06-20,106640,Micro/Pequeña
+5098,Comercial Select Ltd.,Convenience,SMB,E-commerce,Peru,AMERICAS,Trujillo,2025-02-10,265498,Micro/Pequeña
+5099,Alimentos Premier S.A.S.,Supermercado,SMB,E-commerce,United Kingdom,EMEA,London,2022-03-18,247688,Micro/Pequeña
+5100,Mayorista Premier SL,Mayorista,SMB,Retail,United States,AMERICAS,Miami,2025-08-24,129692,Micro/Pequeña
+5101,Distribuidora Andes SPA,Mayorista,SMB,Retail,Chile,AMERICAS,Santiago,2021-02-06,234973,Micro/Pequeña
+5102,Alimentos Pacífico GmbH,HORECA,SMB,Directo,United Arab Emirates,EMEA,Dubai,2023-08-09,630002,Micro/Pequeña
+5103,Delicias Fresco LLC,Supermercado,Mid-Market,Retail,Mexico,AMERICAS,Guadalajara,2024-10-15,217447,Micro/Pequeña
+5104,Tiendas Fresco SPA,E-commerce,Mid-Market,Retail,China,APAC,Guangzhou,2024-05-07,207077,Micro/Pequeña
+5105,Delicias Andes LLC,HORECA,Mid-Market,Directo,Germany,EMEA,Cologne,2023-10-27,311253,Micro/Pequeña
+5106,Alimentos Atlántico Ltd.,Mayorista,SMB,Directo,Australia,APAC,Melbourne,2021-05-31,724417,Micro/Pequeña
+5107,Mercados Premier Pty Ltd,Convenience,Enterprise,Directo,Japan,APAC,Tokyo,2021-04-29,41503,Micro/Pequeña
+5108,Tiendas Premier S.A.S.,Convenience,Enterprise,E-commerce,Germany,EMEA,Berlin,2022-10-15,198133,Micro/Pequeña
+5109,Mercados Andes BV,Mayorista,SMB,Distribuidor,New Zealand,APAC,Wellington,2023-08-02,105251,Micro/Pequeña
+5110,Distribuidora Estrella Ltd.,Mayorista,SMB,Distribuidor,Peru,AMERICAS,Arequipa,2023-01-20,105285,Micro/Pequeña
+5111,Mayorista Andes Pty Ltd,HORECA,Mid-Market,E-commerce,Germany,EMEA,Cologne,2021-07-22,126900,Micro/Pequeña
+5112,Cadenas Select Pty Ltd,E-commerce,Enterprise,E-commerce,Singapore,APAC,Singapore,2021-11-16,287507,Micro/Pequeña
+5113,Mercados Global GmbH,HORECA,SMB,Directo,South Africa,EMEA,Johannesburg,2021-10-29,252897,Micro/Pequeña
+5114,Tiendas Fresco S.A.,Convenience,SMB,Directo,United States,AMERICAS,New York,2023-03-11,46566,Micro/Pequeña
+5115,Tiendas Pacífico SPA,HORECA,Mid-Market,Retail,Chile,AMERICAS,La Serena,2021-02-01,69258,Micro/Pequeña
+5116,Grupo Express SL,Supermercado,Mid-Market,Retail,Australia,APAC,Perth,2020-11-21,139751,Micro/Pequeña
+5117,Mercados Premier GmbH,Convenience,Mid-Market,E-commerce,France,EMEA,Paris,2025-02-11,351211,Micro/Pequeña
+5118,Mayorista Andes SL,HORECA,SMB,Directo,New Zealand,APAC,Hamilton,2022-02-27,129549,Micro/Pequeña
+5119,Cadenas Estrella BV,Supermercado,SMB,Retail,United Kingdom,EMEA,Birmingham,2024-08-15,1587688,Micro/Pequeña
+5120,Cadenas Global Pty Ltd,Supermercado,Mid-Market,Distribuidor,South Africa,EMEA,Pretoria,2025-03-23,122039,Micro/Pequeña
+5121,Tiendas Select Ltd.,Supermercado,Enterprise,Distribuidor,Australia,APAC,Perth,2023-09-12,324102,Micro/Pequeña
+5122,Comercial Fresco LLC,E-commerce,Enterprise,Directo,Germany,EMEA,Frankfurt,2023-05-19,89564,Micro/Pequeña
+5123,Cadenas Express S.A.S.,Mayorista,SMB,Directo,Singapore,APAC,Singapore,2024-08-16,161135,Micro/Pequeña
+5124,Alimentos Premier GmbH,E-commerce,SMB,Directo,Peru,AMERICAS,Lima,2023-04-09,128051,Micro/Pequeña
+5125,Mayorista Atlántico Pty Ltd,E-commerce,Enterprise,Retail,China,APAC,Shenzhen,2022-05-25,193788,Micro/Pequeña
+5126,Delicias Select Ltd.,E-commerce,SMB,Distribuidor,Japan,APAC,Osaka,2022-04-18,579294,Micro/Pequeña
+5127,Cadenas Sabores S.A.,E-commerce,Enterprise,E-commerce,Mexico,AMERICAS,Monterrey,2022-11-18,216037,Micro/Pequeña
+5128,Alimentos Premier BV,HORECA,Mid-Market,Retail,Germany,EMEA,Hamburg,2024-05-12,169210,Micro/Pequeña
+5129,Mayorista Global LLC,Mayorista,SMB,Retail,United Arab Emirates,EMEA,Sharjah,2022-06-12,169763,Micro/Pequeña
+5130,Súper Express S.A.,HORECA,SMB,Retail,Singapore,APAC,Singapore,2023-02-13,53789,Micro/Pequeña
+5131,Alimentos Premier S.A.,E-commerce,SMB,Retail,France,EMEA,Toulouse,2021-11-27,172009,Micro/Pequeña
+5132,Distribuidora Premier S.A.S.,HORECA,SMB,E-commerce,Argentina,AMERICAS,La Plata,2024-05-04,199370,Micro/Pequeña
+5133,Mercados Pacífico S.A.S.,Supermercado,SMB,Distribuidor,China,APAC,Guangzhou,2022-09-18,142763,Micro/Pequeña
+5134,Distribuidora Global BV,Mayorista,Mid-Market,Retail,United Arab Emirates,EMEA,Sharjah,2024-06-28,458069,Micro/Pequeña
+5135,Delicias Andes LLC,E-commerce,SMB,Directo,Italy,EMEA,Naples,2021-06-14,87936,Micro/Pequeña
+5136,Mercados Andes S.A.S.,Convenience,SMB,Directo,Australia,APAC,Brisbane,2021-09-02,108886,Micro/Pequeña
+5137,Comercial Global S.A.,Mayorista,SMB,Directo,South Africa,EMEA,Cape Town,2021-02-05,57274,Micro/Pequeña
+5138,Alimentos Atlántico BV,Mayorista,SMB,Retail,Germany,EMEA,Hamburg,2023-06-10,239973,Micro/Pequeña
+5139,Alimentos Andes SPA,Convenience,Mid-Market,Distribuidor,Netherlands,EMEA,The Hague,2024-10-03,271908,Micro/Pequeña
+5140,Súper Premier GmbH,E-commerce,Enterprise,Distribuidor,India,APAC,Delhi,2022-05-20,89962,Micro/Pequeña
+5141,Tiendas Select Ltd.,Supermercado,SMB,Retail,South Africa,EMEA,Durban,2022-08-02,157680,Micro/Pequeña
+5142,Mercados Sabores Pty Ltd,Mayorista,Enterprise,E-commerce,Mexico,AMERICAS,Puebla,2021-05-20,168034,Micro/Pequeña
+5143,Distribuidora Atlántico SPA,E-commerce,SMB,Retail,Germany,EMEA,Munich,2025-06-28,213720,Micro/Pequeña
+5144,Tiendas Estrella SPA,HORECA,SMB,E-commerce,South Korea,APAC,Incheon,2025-02-25,144690,Micro/Pequeña
+5145,Delicias Premier GmbH,HORECA,Mid-Market,Directo,United Kingdom,EMEA,London,2021-09-12,198714,Micro/Pequeña
+5146,Súper Fresco GmbH,Mayorista,SMB,Distribuidor,Peru,AMERICAS,Chiclayo,2022-04-08,99581,Micro/Pequeña
+5147,Tiendas Premier S.A.,Supermercado,Enterprise,Directo,New Zealand,APAC,Wellington,2021-05-10,82703,Micro/Pequeña
+5148,Tiendas Global SPA,Convenience,SMB,Directo,South Korea,APAC,Incheon,2023-11-30,210414,Micro/Pequeña
+5149,Cadenas Select GmbH,Convenience,Enterprise,E-commerce,Chile,AMERICAS,Valparaíso,2023-07-25,188461,Micro/Pequeña
+5150,Grupo Andes Pty Ltd,E-commerce,Mid-Market,E-commerce,Chile,AMERICAS,Concepción,2023-01-18,131173,Micro/Pequeña
+5151,Cadenas Global S.A.S.,Convenience,SMB,Retail,Mexico,AMERICAS,Guadalajara,2023-11-10,97129,Micro/Pequeña
+5152,Mayorista Global GmbH,Mayorista,SMB,Directo,Italy,EMEA,Rome,2023-10-19,95814,Micro/Pequeña
+5153,Súper Premier S.A.,Mayorista,SMB,Directo,South Korea,APAC,Daegu,2023-09-07,88207,Micro/Pequeña
+5154,Distribuidora Premier GmbH,Mayorista,Enterprise,Distribuidor,India,APAC,Chennai,2024-05-02,545481,Micro/Pequeña
+5155,Comercial Estrella GmbH,Supermercado,SMB,Distribuidor,Australia,APAC,Perth,2023-03-22,57249,Micro/Pequeña
+5156,Cadenas Pacífico SPA,Supermercado,Enterprise,Distribuidor,United Arab Emirates,EMEA,Dubai,2022-03-19,149350,Micro/Pequeña
+5157,Delicias Pacífico SPA,HORECA,SMB,Retail,South Africa,EMEA,Durban,2024-06-23,256331,Micro/Pequeña
+5158,Tiendas Estrella SL,E-commerce,SMB,Retail,Australia,APAC,Sydney,2023-07-11,154580,Micro/Pequeña
+5159,Grupo Andes SL,E-commerce,Mid-Market,Distribuidor,Colombia,AMERICAS,Barranquilla,2025-02-04,133578,Micro/Pequeña
+5160,Tiendas Atlántico S.A.S.,Supermercado,Enterprise,Retail,Japan,APAC,Yokohama,2023-05-17,105762,Micro/Pequeña
+5161,Comercial Global LLC,Convenience,Mid-Market,Directo,South Africa,EMEA,Johannesburg,2023-10-28,444777,Micro/Pequeña
+5162,Cadenas Atlántico LLC,Convenience,Mid-Market,Directo,Argentina,AMERICAS,La Plata,2021-03-27,206843,Micro/Pequeña
+5163,Tiendas Pacífico Ltd.,Convenience,Mid-Market,Directo,Peru,AMERICAS,Trujillo,2023-08-07,620369,Micro/Pequeña
+5164,Comercial Pacífico S.A.,Convenience,SMB,Directo,Japan,APAC,Yokohama,2022-12-24,310800,Micro/Pequeña
+5165,Comercial Pacífico GmbH,HORECA,SMB,E-commerce,Spain,EMEA,Barcelona,2022-09-03,287506,Micro/Pequeña
+5166,Distribuidora Premier Pty Ltd,E-commerce,SMB,Directo,Canada,AMERICAS,Vancouver,2025-09-15,177053,Micro/Pequeña
+5167,Mayorista Select LLC,HORECA,SMB,Directo,Spain,EMEA,Bilbao,2023-04-19,233306,Micro/Pequeña
+5168,Mayorista Estrella S.A.,HORECA,Mid-Market,E-commerce,India,APAC,Mumbai,2025-08-13,91169,Micro/Pequeña
+5169,Mayorista Premier S.A.S.,E-commerce,Mid-Market,Directo,United Arab Emirates,EMEA,Ajman,2023-11-12,131570,Micro/Pequeña
+5170,Distribuidora Pacífico GmbH,HORECA,SMB,Distribuidor,Mexico,AMERICAS,Monterrey,2023-08-07,371575,Micro/Pequeña
+5171,Mercados Fresco BV,HORECA,SMB,E-commerce,India,APAC,Chennai,2024-08-23,170631,Micro/Pequeña
+5172,Distribuidora Andes BV,HORECA,SMB,Retail,Germany,EMEA,Frankfurt,2023-08-15,79676,Micro/Pequeña
+5173,Súper Express SL,E-commerce,SMB,Retail,Indonesia,APAC,Surabaya,2022-05-04,134811,Micro/Pequeña
+5174,Grupo Express SL,E-commerce,Mid-Market,Directo,South Africa,EMEA,Pretoria,2024-02-16,187621,Micro/Pequeña
+5175,Mayorista Andes S.A.S.,Mayorista,Mid-Market,Distribuidor,New Zealand,APAC,Christchurch,2023-07-11,168501,Micro/Pequeña
+5176,Grupo Pacífico BV,E-commerce,SMB,Directo,Mexico,AMERICAS,Ciudad de México,2024-07-08,134782,Micro/Pequeña
+5177,Distribuidora Express SL,HORECA,SMB,E-commerce,Canada,AMERICAS,Ottawa,2023-01-06,268949,Micro/Pequeña
+5178,Delicias Sabores SL,Supermercado,Enterprise,E-commerce,New Zealand,APAC,Hamilton,2024-03-23,323541,Micro/Pequeña
+5179,Alimentos Premier LLC,HORECA,Enterprise,Distribuidor,Brazil,AMERICAS,Curitiba,2023-03-31,205148,Micro/Pequeña
+5180,Distribuidora Sabores LLC,HORECA,SMB,E-commerce,Brazil,AMERICAS,Belo Horizonte,2021-10-22,49396,Micro/Pequeña
+5181,Delicias Sabores S.A.,HORECA,SMB,Directo,Netherlands,EMEA,The Hague,2024-03-19,156547,Micro/Pequeña
+5182,Grupo Estrella Ltd.,Mayorista,Mid-Market,E-commerce,Chile,AMERICAS,Concepción,2021-09-03,357136,Micro/Pequeña
+5183,Alimentos Estrella S.A.S.,E-commerce,SMB,Directo,Argentina,AMERICAS,La Plata,2025-05-28,59347,Micro/Pequeña
+5184,Mercados Premier SL,Convenience,SMB,Retail,Indonesia,APAC,Bekasi,2022-05-28,47340,Micro/Pequeña
+5185,Delicias Fresco S.A.S.,Mayorista,Mid-Market,E-commerce,Chile,AMERICAS,Concepción,2023-03-31,465060,Micro/Pequeña
+5186,Distribuidora Sabores Pty Ltd,Convenience,SMB,Directo,Canada,AMERICAS,Vancouver,2020-12-31,327086,Micro/Pequeña
+5187,Mercados Sabores LLC,E-commerce,SMB,Retail,New Zealand,APAC,Hamilton,2023-11-14,138036,Micro/Pequeña
+5188,Distribuidora Sabores Pty Ltd,Mayorista,SMB,Retail,China,APAC,Shanghai,2023-12-22,250515,Micro/Pequeña
+5189,Mercados Fresco S.A.,Supermercado,SMB,Distribuidor,China,APAC,Shenzhen,2023-11-04,112408,Micro/Pequeña
+5190,Alimentos Sabores GmbH,Mayorista,SMB,Distribuidor,United States,AMERICAS,Los Angeles,2021-10-18,528632,Micro/Pequeña
+5191,Mercados Pacífico Ltd.,Supermercado,SMB,Retail,France,EMEA,Paris,2022-10-12,862116,Micro/Pequeña
+5192,Distribuidora Express S.A.,Convenience,SMB,E-commerce,Italy,EMEA,Bologna,2022-09-10,69359,Micro/Pequeña
+5193,Grupo Fresco SPA,E-commerce,SMB,Directo,Netherlands,EMEA,Amsterdam,2025-07-31,72241,Micro/Pequeña
+5194,Distribuidora Express S.A.,E-commerce,Mid-Market,E-commerce,South Korea,APAC,Daegu,2025-01-20,68993,Micro/Pequeña
+5195,Grupo Andes SPA,HORECA,SMB,Retail,France,EMEA,Lyon,2024-10-14,167571,Micro/Pequeña
+5196,Cadenas Andes SPA,E-commerce,SMB,Retail,Brazil,AMERICAS,Rio de Janeiro,2022-03-15,184804,Micro/Pequeña
+5197,Alimentos Andes BV,Convenience,Enterprise,E-commerce,Germany,EMEA,Hamburg,2024-11-17,94592,Micro/Pequeña
+5198,Grupo Global Ltd.,HORECA,SMB,Distribuidor,Australia,APAC,Sydney,2023-09-21,278760,Micro/Pequeña
+5199,Súper Pacífico Ltd.,Convenience,SMB,E-commerce,Peru,AMERICAS,Lima,2021-11-06,94255,Micro/Pequeña
+5200,Mayorista Fresco Pty Ltd,Convenience,Mid-Market,Retail,Australia,APAC,Sydney,2024-04-08,298580,Micro/Pequeña
+5201,Grupo Pacífico Pty Ltd,HORECA,Mid-Market,E-commerce,New Zealand,APAC,Tauranga,2021-07-07,226324,Micro/Pequeña
+5202,Tiendas Fresco S.A.,E-commerce,SMB,E-commerce,Mexico,AMERICAS,Puebla,2021-07-09,71765,Micro/Pequeña
+5203,Mayorista Premier S.A.,Supermercado,SMB,E-commerce,Spain,EMEA,Bilbao,2021-03-06,50951,Micro/Pequeña
+5204,Distribuidora Fresco BV,Mayorista,SMB,Directo,Canada,AMERICAS,Montreal,2023-10-03,374265,Micro/Pequeña
+5205,Mayorista Fresco LLC,HORECA,SMB,Directo,Italy,EMEA,Turin,2025-05-13,190295,Micro/Pequeña
+5206,Comercial Premier S.A.S.,E-commerce,SMB,Distribuidor,France,EMEA,Nice,2025-04-24,127408,Micro/Pequeña
+5207,Comercial Atlántico Pty Ltd,HORECA,SMB,Distribuidor,France,EMEA,Paris,2025-01-26,37142,Micro/Pequeña
+5208,Grupo Global GmbH,HORECA,SMB,Distribuidor,South Africa,EMEA,Port Elizabeth,2025-05-28,486002,Micro/Pequeña
+5209,Grupo Andes SL,Mayorista,SMB,Directo,Italy,EMEA,Turin,2021-11-23,240132,Micro/Pequeña
+5210,Tiendas Fresco Ltd.,E-commerce,SMB,E-commerce,Brazil,AMERICAS,Curitiba,2021-05-22,88173,Micro/Pequeña
+5211,Grupo Sabores SPA,HORECA,Mid-Market,Distribuidor,France,EMEA,Paris,2020-11-19,61823,Micro/Pequeña
+5212,Cadenas Express SL,Supermercado,SMB,E-commerce,Argentina,AMERICAS,La Plata,2024-11-05,165940,Micro/Pequeña
+5213,Cadenas Global S.A.,Supermercado,SMB,Retail,Argentina,AMERICAS,La Plata,2023-11-24,177931,Micro/Pequeña
+5214,Grupo Premier LLC,Convenience,SMB,Distribuidor,Spain,EMEA,Valencia,2021-04-24,103213,Micro/Pequeña
+5215,Tiendas Andes BV,Convenience,SMB,Directo,Peru,AMERICAS,Arequipa,2024-10-01,115729,Micro/Pequeña
+5216,Delicias Pacífico SPA,Supermercado,SMB,E-commerce,Japan,APAC,Fukuoka,2023-06-16,284429,Micro/Pequeña
+5217,Mayorista Estrella SPA,Convenience,SMB,Distribuidor,Argentina,AMERICAS,Córdoba,2025-05-21,180167,Micro/Pequeña
+5218,Mayorista Atlántico BV,E-commerce,SMB,E-commerce,Spain,EMEA,Barcelona,2024-04-30,288109,Micro/Pequeña
+5219,Grupo Fresco Pty Ltd,E-commerce,Mid-Market,Distribuidor,Peru,AMERICAS,Trujillo,2023-10-02,242008,Micro/Pequeña
+5220,Alimentos Atlántico Ltd.,E-commerce,SMB,Retail,South Africa,EMEA,Durban,2021-09-18,120384,Micro/Pequeña
+5221,Cadenas Andes BV,E-commerce,Enterprise,E-commerce,United Kingdom,EMEA,London,2023-06-03,230083,Micro/Pequeña
+5222,Tiendas Premier BV,Supermercado,SMB,Distribuidor,Brazil,AMERICAS,Belo Horizonte,2025-02-03,189302,Micro/Pequeña
+5223,Mayorista Global S.A.,Supermercado,Mid-Market,Distribuidor,Argentina,AMERICAS,Mendoza,2023-12-02,538367,Micro/Pequeña
+5224,Súper Express S.A.S.,E-commerce,SMB,E-commerce,Netherlands,EMEA,Amsterdam,2025-04-30,141694,Micro/Pequeña
+5225,Distribuidora Global Ltd.,Supermercado,SMB,E-commerce,Spain,EMEA,Barcelona,2023-03-29,227244,Micro/Pequeña
+5226,Alimentos Premier Pty Ltd,Mayorista,SMB,Retail,Argentina,AMERICAS,Buenos Aires,2025-09-06,658622,Micro/Pequeña
+5227,Tiendas Atlántico Ltd.,Supermercado,SMB,Directo,India,APAC,Mumbai,2022-06-12,652648,Micro/Pequeña
+5228,Distribuidora Sabores LLC,HORECA,Mid-Market,Retail,Japan,APAC,Fukuoka,2024-10-30,154790,Micro/Pequeña
+5229,Mercados Fresco Pty Ltd,Supermercado,Mid-Market,Distribuidor,Germany,EMEA,Berlin,2021-10-04,79485,Micro/Pequeña
+5230,Cadenas Fresco LLC,E-commerce,SMB,Directo,Mexico,AMERICAS,Ciudad de México,2021-04-25,211039,Micro/Pequeña
+5231,Comercial Fresco SL,Mayorista,Enterprise,Retail,Singapore,APAC,Singapore,2024-02-06,106639,Micro/Pequeña
+5232,Distribuidora Select SL,E-commerce,SMB,Distribuidor,Peru,AMERICAS,Chiclayo,2024-04-21,229035,Micro/Pequeña
+5233,Mercados Premier S.A.,HORECA,Mid-Market,Directo,Mexico,AMERICAS,Querétaro,2023-04-27,491931,Micro/Pequeña
+5234,Comercial Global S.A.S.,Mayorista,Mid-Market,E-commerce,Australia,APAC,Perth,2023-07-11,119407,Micro/Pequeña
+5235,Alimentos Estrella SL,Supermercado,SMB,E-commerce,Spain,EMEA,Barcelona,2025-06-30,224380,Micro/Pequeña
+5236,Mayorista Pacífico Ltd.,Convenience,SMB,Retail,Japan,APAC,Yokohama,2025-05-07,288997,Micro/Pequeña
+5237,Súper Estrella LLC,Supermercado,Mid-Market,E-commerce,Mexico,AMERICAS,Puebla,2022-02-05,49261,Micro/Pequeña
+5238,Cadenas Premier GmbH,Mayorista,Mid-Market,Retail,Canada,AMERICAS,Montreal,2023-07-09,43934,Micro/Pequeña
+5239,Comercial Global GmbH,Mayorista,Mid-Market,E-commerce,Canada,AMERICAS,Vancouver,2025-04-26,127254,Micro/Pequeña
+5240,Mayorista Express SL,E-commerce,SMB,Retail,Brazil,AMERICAS,Belo Horizonte,2025-04-24,137664,Micro/Pequeña
+5241,Cadenas Sabores S.A.S.,E-commerce,SMB,E-commerce,Chile,AMERICAS,La Serena,2021-03-21,289576,Micro/Pequeña
+5242,Delicias Pacífico BV,Supermercado,SMB,Retail,Indonesia,APAC,Medan,2022-10-19,57814,Micro/Pequeña
+5243,Grupo Sabores GmbH,Supermercado,SMB,Directo,Germany,EMEA,Hamburg,2022-11-12,362444,Micro/Pequeña
+5244,Mayorista Global Pty Ltd,E-commerce,Mid-Market,Distribuidor,South Africa,EMEA,Port Elizabeth,2022-02-11,320022,Micro/Pequeña
+5245,Tiendas Estrella S.A.S.,HORECA,Mid-Market,Retail,Canada,AMERICAS,Montreal,2024-03-15,172376,Micro/Pequeña
+5246,Comercial Pacífico Pty Ltd,Mayorista,Mid-Market,Distribuidor,New Zealand,APAC,Hamilton,2022-11-30,291045,Micro/Pequeña
+5247,Grupo Global SPA,Supermercado,SMB,Distribuidor,Canada,AMERICAS,Vancouver,2024-01-27,89387,Micro/Pequeña
+5248,Mayorista Global SL,HORECA,Mid-Market,Distribuidor,South Korea,APAC,Seoul,2024-04-17,127609,Micro/Pequeña
+5249,Cadenas Global SPA,HORECA,Mid-Market,Distribuidor,South Africa,EMEA,Johannesburg,2022-06-21,290801,Micro/Pequeña
+5250,Comercial Pacífico Pty Ltd,Convenience,SMB,Directo,France,EMEA,Marseille,2025-02-12,169161,Micro/Pequeña
+5251,Tiendas Sabores Pty Ltd,HORECA,SMB,Directo,China,APAC,Guangzhou,2022-06-23,940326,Micro/Pequeña
+5252,Súper Andes Ltd.,Mayorista,SMB,Retail,Colombia,AMERICAS,Cartagena,2023-05-26,413043,Micro/Pequeña
+5253,Distribuidora Global SL,Convenience,Mid-Market,Retail,Mexico,AMERICAS,Puebla,2022-02-17,659687,Micro/Pequeña
+5254,Tiendas Pacífico Ltd.,HORECA,SMB,E-commerce,Singapore,APAC,Singapore,2025-09-05,150485,Micro/Pequeña
+5255,Súper Pacífico LLC,Convenience,SMB,Directo,Spain,EMEA,Bilbao,2025-08-24,204535,Micro/Pequeña
+5256,Mayorista Select Ltd.,Mayorista,SMB,E-commerce,United Arab Emirates,EMEA,Dubai,2024-11-18,277435,Micro/Pequeña
+5257,Mercados Premier BV,Supermercado,SMB,E-commerce,India,APAC,Mumbai,2022-05-01,188878,Micro/Pequeña
+5258,Alimentos Global S.A.S.,HORECA,Mid-Market,Directo,Netherlands,EMEA,Eindhoven,2021-03-14,255339,Micro/Pequeña
+5259,Alimentos Select Ltd.,HORECA,SMB,E-commerce,South Africa,EMEA,Pretoria,2022-12-13,486646,Micro/Pequeña
+5260,Distribuidora Select Ltd.,HORECA,Mid-Market,Directo,Argentina,AMERICAS,Mendoza,2023-04-12,106739,Micro/Pequeña
+5261,Súper Global BV,Convenience,SMB,E-commerce,Germany,EMEA,Munich,2025-07-27,404859,Micro/Pequeña
+5262,Cadenas Sabores Ltd.,Mayorista,Mid-Market,Distribuidor,Germany,EMEA,Berlin,2022-02-04,129250,Micro/Pequeña
+5263,Cadenas Pacífico Ltd.,HORECA,SMB,Directo,Australia,APAC,Brisbane,2024-07-23,117102,Micro/Pequeña
+5264,Delicias Estrella S.A.,HORECA,SMB,E-commerce,Chile,AMERICAS,Antofagasta,2023-06-14,68565,Micro/Pequeña
+5265,Súper Fresco SPA,HORECA,SMB,E-commerce,Mexico,AMERICAS,Ciudad de México,2023-11-25,75391,Micro/Pequeña
+5266,Tiendas Premier LLC,E-commerce,SMB,E-commerce,India,APAC,Mumbai,2022-01-22,344447,Micro/Pequeña
+5267,Distribuidora Estrella Ltd.,Mayorista,SMB,Retail,New Zealand,APAC,Hamilton,2023-02-22,108232,Micro/Pequeña
+5268,Súper Global Ltd.,E-commerce,SMB,Retail,South Africa,EMEA,Pretoria,2025-01-15,289589,Micro/Pequeña
+5269,Alimentos Global BV,Mayorista,SMB,Retail,France,EMEA,Marseille,2022-05-01,171325,Micro/Pequeña
+5270,Mayorista Andes GmbH,Mayorista,SMB,Distribuidor,Japan,APAC,Tokyo,2024-10-04,56843,Micro/Pequeña
+5271,Comercial Sabores SPA,Convenience,SMB,Directo,South Africa,EMEA,Cape Town,2022-06-01,135602,Micro/Pequeña
+5272,Grupo Fresco SL,Convenience,SMB,Distribuidor,India,APAC,Hyderabad,2025-08-22,24641,Micro/Pequeña
+5273,Mayorista Sabores Pty Ltd,E-commerce,Enterprise,Retail,Colombia,AMERICAS,Medellín,2025-03-23,156685,Micro/Pequeña
+5274,Súper Atlántico SL,E-commerce,Mid-Market,Retail,United States,AMERICAS,New York,2022-12-18,79854,Micro/Pequeña
+5275,Delicias Premier GmbH,Mayorista,Enterprise,Retail,Canada,AMERICAS,Toronto,2023-10-28,233670,Micro/Pequeña
+5276,Alimentos Sabores SL,Supermercado,SMB,Retail,Japan,APAC,Tokyo,2024-10-09,985941,Micro/Pequeña
+5277,Comercial Fresco BV,Supermercado,SMB,Retail,Italy,EMEA,Naples,2025-02-13,169643,Micro/Pequeña
+5278,Distribuidora Express BV,HORECA,SMB,E-commerce,Colombia,AMERICAS,Cali,2023-02-07,150182,Micro/Pequeña
+5279,Alimentos Andes SPA,Mayorista,SMB,Directo,South Africa,EMEA,Port Elizabeth,2024-07-14,181411,Micro/Pequeña
+5280,Alimentos Atlántico BV,HORECA,SMB,E-commerce,Spain,EMEA,Valencia,2022-07-06,98815,Micro/Pequeña
+5281,Comercial Pacífico SL,Supermercado,Mid-Market,Directo,Italy,EMEA,Bologna,2022-06-05,175343,Micro/Pequeña
+5282,Delicias Select Ltd.,E-commerce,SMB,Distribuidor,United Arab Emirates,EMEA,Al Ain,2024-05-02,37992,Micro/Pequeña
+5283,Mercados Fresco GmbH,Mayorista,SMB,Distribuidor,France,EMEA,Nice,2023-06-08,68292,Micro/Pequeña
+5284,Delicias Sabores Pty Ltd,HORECA,SMB,Retail,South Korea,APAC,Incheon,2022-03-08,60763,Micro/Pequeña
+5285,Mercados Fresco GmbH,Mayorista,Mid-Market,Directo,United States,AMERICAS,Chicago,2021-11-12,94421,Micro/Pequeña
+5286,Tiendas Fresco LLC,HORECA,Mid-Market,Retail,Indonesia,APAC,Jakarta,2025-07-23,228598,Micro/Pequeña
+5287,Alimentos Select SPA,HORECA,Mid-Market,Retail,Indonesia,APAC,Jakarta,2023-06-06,94762,Micro/Pequeña
+5288,Súper Estrella Pty Ltd,Supermercado,SMB,Directo,Argentina,AMERICAS,Córdoba,2024-06-30,984570,Micro/Pequeña
+5289,Súper Express BV,Convenience,SMB,Retail,France,EMEA,Toulouse,2022-04-12,180647,Micro/Pequeña
+5290,Cadenas Atlántico BV,Supermercado,SMB,Distribuidor,India,APAC,Hyderabad,2021-03-28,541262,Micro/Pequeña
+5291,Grupo Pacífico Pty Ltd,HORECA,Mid-Market,Retail,France,EMEA,Toulouse,2022-08-31,221610,Micro/Pequeña
+5292,Tiendas Fresco Pty Ltd,HORECA,Mid-Market,E-commerce,Japan,APAC,Yokohama,2022-07-30,49747,Micro/Pequeña
+5293,Súper Sabores GmbH,Mayorista,SMB,E-commerce,Colombia,AMERICAS,Medellín,2024-10-21,86649,Micro/Pequeña
+5294,Mayorista Global BV,E-commerce,SMB,E-commerce,Singapore,APAC,Singapore,2025-04-18,205093,Micro/Pequeña
+5295,Delicias Select SPA,Mayorista,Mid-Market,Directo,Indonesia,APAC,Bandung,2023-06-24,299241,Micro/Pequeña
+5296,Comercial Sabores S.A.S.,Convenience,Mid-Market,E-commerce,Italy,EMEA,Naples,2021-06-22,99405,Micro/Pequeña
+5297,Súper Atlántico BV,Mayorista,SMB,Retail,Spain,EMEA,Seville,2024-08-16,60722,Micro/Pequeña
+5298,Distribuidora Fresco LLC,Mayorista,Mid-Market,Distribuidor,United Kingdom,EMEA,Glasgow,2023-07-04,389526,Micro/Pequeña
+5299,Súper Estrella S.A.S.,HORECA,SMB,Distribuidor,Peru,AMERICAS,Lima,2023-02-19,35635,Micro/Pequeña
+5300,Alimentos Estrella BV,E-commerce,SMB,Directo,Netherlands,EMEA,Utrecht,2021-07-09,111141,Micro/Pequeña
+5301,Súper Sabores SL,E-commerce,Mid-Market,Retail,Chile,AMERICAS,La Serena,2023-12-24,215215,Micro/Pequeña
+5302,Cadenas Estrella Ltd.,Supermercado,Enterprise,Distribuidor,Germany,EMEA,Berlin,2020-11-30,128669,Micro/Pequeña
+5303,Mayorista Pacífico GmbH,Supermercado,SMB,Retail,Netherlands,EMEA,Rotterdam,2024-04-08,417579,Micro/Pequeña
+5304,Grupo Sabores Pty Ltd,Mayorista,Mid-Market,Directo,Canada,AMERICAS,Toronto,2025-01-22,62890,Micro/Pequeña
+5305,Alimentos Select Pty Ltd,HORECA,Mid-Market,Retail,Australia,APAC,Adelaide,2024-05-10,117171,Micro/Pequeña
+5306,Alimentos Premier GmbH,Supermercado,Enterprise,E-commerce,United Kingdom,EMEA,Manchester,2024-07-01,200408,Micro/Pequeña
+5307,Tiendas Fresco LLC,Supermercado,Mid-Market,E-commerce,Singapore,APAC,Singapore,2023-06-01,251691,Micro/Pequeña
+5308,Cadenas Global S.A.S.,E-commerce,Enterprise,Retail,Chile,AMERICAS,Antofagasta,2025-08-05,52014,Micro/Pequeña
+5309,Mayorista Global LLC,Convenience,SMB,Distribuidor,Italy,EMEA,Rome,2022-06-27,239499,Micro/Pequeña
+5310,Mayorista Sabores SL,E-commerce,SMB,Distribuidor,United States,AMERICAS,Chicago,2024-02-06,194701,Micro/Pequeña
+5311,Tiendas Global LLC,HORECA,Mid-Market,Directo,Germany,EMEA,Cologne,2023-06-18,323800,Micro/Pequeña
+5312,Alimentos Express BV,E-commerce,SMB,E-commerce,Canada,AMERICAS,Toronto,2021-01-11,129795,Micro/Pequeña
+5313,Grupo Fresco LLC,Supermercado,Mid-Market,E-commerce,Singapore,APAC,Singapore,2021-05-18,362270,Micro/Pequeña
+5314,Mayorista Fresco SL,E-commerce,SMB,Distribuidor,Peru,AMERICAS,Arequipa,2022-12-01,180420,Micro/Pequeña
+5315,Súper Fresco S.A.S.,E-commerce,SMB,Distribuidor,Netherlands,EMEA,The Hague,2022-02-04,139277,Micro/Pequeña
+5316,Distribuidora Fresco S.A.S.,HORECA,SMB,E-commerce,China,APAC,Guangzhou,2023-11-10,82198,Micro/Pequeña
+5317,Delicias Select Ltd.,HORECA,SMB,Distribuidor,Canada,AMERICAS,Ottawa,2025-06-10,340288,Micro/Pequeña
+5318,Distribuidora Atlántico Pty Ltd,HORECA,SMB,Retail,Chile,AMERICAS,Concepción,2023-11-22,173985,Micro/Pequeña
+5319,Mayorista Pacífico BV,E-commerce,SMB,Directo,Mexico,AMERICAS,Querétaro,2021-05-28,184485,Micro/Pequeña
+5320,Cadenas Premier GmbH,HORECA,SMB,Directo,Netherlands,EMEA,Eindhoven,2021-08-17,108776,Micro/Pequeña
+5321,Comercial Atlántico S.A.S.,E-commerce,SMB,E-commerce,Indonesia,APAC,Jakarta,2024-09-16,177266,Micro/Pequeña
+5322,Cadenas Estrella S.A.S.,Mayorista,SMB,Directo,Canada,AMERICAS,Calgary,2025-02-27,127195,Micro/Pequeña
+5323,Alimentos Pacífico SPA,Mayorista,SMB,Retail,United Arab Emirates,EMEA,Dubai,2022-11-10,192868,Micro/Pequeña
+5324,Mercados Andes BV,E-commerce,SMB,Retail,Spain,EMEA,Seville,2025-07-17,104937,Micro/Pequeña
+5325,Cadenas Express BV,Supermercado,SMB,Distribuidor,Argentina,AMERICAS,Rosario,2025-05-08,578800,Micro/Pequeña
+5326,Tiendas Premier BV,Supermercado,SMB,Directo,Argentina,AMERICAS,Córdoba,2025-05-31,76004,Micro/Pequeña
+5327,Súper Premier SL,E-commerce,SMB,Distribuidor,Netherlands,EMEA,The Hague,2024-12-15,311962,Micro/Pequeña
+5328,Comercial Express S.A.,Convenience,SMB,Directo,Argentina,AMERICAS,Rosario,2023-06-22,64631,Micro/Pequeña
+5329,Delicias Estrella Pty Ltd,Supermercado,SMB,Directo,Peru,AMERICAS,Arequipa,2025-02-12,138916,Micro/Pequeña
+5330,Mercados Premier LLC,Convenience,Mid-Market,Directo,India,APAC,Mumbai,2023-11-25,285889,Micro/Pequeña
+5331,Cadenas Sabores LLC,Supermercado,Mid-Market,Distribuidor,Japan,APAC,Osaka,2022-05-11,312130,Micro/Pequeña
+5332,Súper Sabores Ltd.,Mayorista,SMB,E-commerce,Indonesia,APAC,Bekasi,2022-08-30,420160,Micro/Pequeña
+5333,Tiendas Sabores S.A.,Convenience,SMB,Retail,New Zealand,APAC,Tauranga,2021-06-07,334385,Micro/Pequeña
+5334,Cadenas Premier S.A.,Convenience,SMB,Retail,Japan,APAC,Fukuoka,2023-07-31,67798,Micro/Pequeña
+5335,Mercados Express Ltd.,HORECA,SMB,E-commerce,Spain,EMEA,Seville,2024-10-16,1008711,Micro/Pequeña
+5336,Súper Atlántico GmbH,Convenience,Mid-Market,Retail,Germany,EMEA,Frankfurt,2025-05-02,142209,Micro/Pequeña
+5337,Cadenas Express SPA,E-commerce,SMB,Directo,Singapore,APAC,Singapore,2021-08-07,146118,Micro/Pequeña
+5338,Súper Sabores LLC,Convenience,SMB,Retail,Japan,APAC,Fukuoka,2022-12-31,155311,Micro/Pequeña
+5339,Distribuidora Select LLC,E-commerce,SMB,E-commerce,France,EMEA,Paris,2024-01-10,102279,Micro/Pequeña
+5340,Distribuidora Atlántico BV,E-commerce,SMB,Directo,Canada,AMERICAS,Montreal,2022-06-21,306072,Micro/Pequeña
+5341,Tiendas Estrella LLC,Convenience,SMB,E-commerce,Colombia,AMERICAS,Barranquilla,2025-05-08,39801,Micro/Pequeña
+5342,Delicias Atlántico SPA,E-commerce,Mid-Market,Distribuidor,Colombia,AMERICAS,Bogotá,2023-02-23,37948,Micro/Pequeña
+5343,Mercados Premier BV,Mayorista,SMB,E-commerce,Peru,AMERICAS,Chiclayo,2024-05-07,66244,Micro/Pequeña
+5344,Grupo Select Pty Ltd,Mayorista,SMB,E-commerce,Australia,APAC,Brisbane,2023-01-08,335135,Micro/Pequeña
+5345,Súper Global SL,E-commerce,Mid-Market,E-commerce,South Africa,EMEA,Johannesburg,2021-09-27,57532,Micro/Pequeña
+5346,Alimentos Estrella GmbH,HORECA,Mid-Market,Distribuidor,Netherlands,EMEA,Amsterdam,2021-09-03,268170,Micro/Pequeña
+5347,Tiendas Pacífico LLC,HORECA,Mid-Market,Retail,Japan,APAC,Fukuoka,2022-10-19,168200,Micro/Pequeña
+5348,Mayorista Select SL,E-commerce,SMB,Distribuidor,France,EMEA,Lyon,2025-08-18,113311,Micro/Pequeña
+5349,Alimentos Global Ltd.,E-commerce,SMB,Retail,United Kingdom,EMEA,Leeds,2023-10-20,436499,Micro/Pequeña
+5350,Cadenas Estrella BV,E-commerce,SMB,Distribuidor,Argentina,AMERICAS,La Plata,2020-11-09,50147,Micro/Pequeña
+5351,Mercados Pacífico LLC,Supermercado,Mid-Market,Directo,Canada,AMERICAS,Toronto,2021-01-07,47523,Micro/Pequeña
+5352,Cadenas Premier SL,Supermercado,SMB,Distribuidor,Mexico,AMERICAS,Guadalajara,2022-07-08,282186,Micro/Pequeña
+5353,Mayorista Estrella S.A.,HORECA,Mid-Market,Retail,Canada,AMERICAS,Ottawa,2024-11-27,118583,Micro/Pequeña
+5354,Comercial Select GmbH,E-commerce,SMB,Directo,Japan,APAC,Fukuoka,2023-10-12,137097,Micro/Pequeña
+5355,Alimentos Andes S.A.S.,Supermercado,SMB,Retail,Japan,APAC,Yokohama,2025-03-13,87709,Micro/Pequeña
+5356,Delicias Select GmbH,Convenience,Enterprise,Distribuidor,China,APAC,Beijing,2025-07-17,241386,Micro/Pequeña
+5357,Grupo Express Pty Ltd,E-commerce,Enterprise,Directo,Spain,EMEA,Valencia,2022-01-12,55671,Micro/Pequeña
+5358,Distribuidora Estrella S.A.S.,Convenience,Enterprise,E-commerce,South Korea,APAC,Busan,2025-09-05,152059,Micro/Pequeña
+5359,Comercial Estrella Ltd.,E-commerce,SMB,Retail,Italy,EMEA,Turin,2021-05-01,169062,Micro/Pequeña
+5360,Delicias Andes BV,E-commerce,SMB,E-commerce,Mexico,AMERICAS,Puebla,2022-03-29,54232,Micro/Pequeña
+5361,Tiendas Estrella S.A.S.,Convenience,SMB,Retail,Canada,AMERICAS,Vancouver,2025-02-10,171403,Micro/Pequeña
+5362,Alimentos Global S.A.,HORECA,SMB,Directo,New Zealand,APAC,Christchurch,2024-04-28,104175,Micro/Pequeña
+5363,Distribuidora Sabores Ltd.,Convenience,SMB,Retail,Colombia,AMERICAS,Cartagena,2022-10-11,374112,Micro/Pequeña
+5364,Cadenas Global SPA,HORECA,SMB,Retail,South Korea,APAC,Busan,2021-06-24,125319,Micro/Pequeña
+5365,Comercial Andes SPA,Supermercado,Mid-Market,E-commerce,Indonesia,APAC,Surabaya,2025-07-16,71574,Micro/Pequeña
+5366,Grupo Estrella GmbH,Mayorista,Enterprise,Retail,Peru,AMERICAS,Lima,2025-09-13,110574,Micro/Pequeña
+5367,Cadenas Express SPA,Convenience,SMB,E-commerce,South Africa,EMEA,Pretoria,2022-08-30,253483,Micro/Pequeña
+5368,Delicias Sabores LLC,E-commerce,SMB,Directo,Chile,AMERICAS,Antofagasta,2021-12-05,105984,Micro/Pequeña
+5369,Alimentos Express Ltd.,Supermercado,Mid-Market,E-commerce,Singapore,APAC,Singapore,2023-03-10,124070,Micro/Pequeña
+5370,Distribuidora Andes S.A.,Mayorista,Mid-Market,E-commerce,Indonesia,APAC,Medan,2025-03-30,238100,Micro/Pequeña
+5371,Distribuidora Pacífico S.A.S.,Mayorista,SMB,E-commerce,Germany,EMEA,Frankfurt,2023-02-04,347502,Micro/Pequeña
+5372,Distribuidora Estrella S.A.S.,E-commerce,SMB,Retail,Chile,AMERICAS,La Serena,2022-07-26,61974,Micro/Pequeña
+5373,Mercados Estrella GmbH,Supermercado,Mid-Market,E-commerce,Spain,EMEA,Bilbao,2021-04-04,97572,Micro/Pequeña
+5374,Delicias Select Ltd.,Supermercado,SMB,Distribuidor,Netherlands,EMEA,Eindhoven,2025-08-10,264694,Micro/Pequeña
+5375,Tiendas Sabores GmbH,Convenience,SMB,Distribuidor,New Zealand,APAC,Hamilton,2024-02-01,77452,Micro/Pequeña
+5376,Mercados Sabores SPA,Supermercado,SMB,Distribuidor,United Arab Emirates,EMEA,Abu Dhabi,2022-01-30,954413,Micro/Pequeña
+5377,Tiendas Atlántico Pty Ltd,Supermercado,Mid-Market,E-commerce,Germany,EMEA,Frankfurt,2021-05-08,112239,Micro/Pequeña
+5378,Distribuidora Pacífico GmbH,Convenience,Mid-Market,Retail,India,APAC,Chennai,2025-08-07,51659,Micro/Pequeña
+5379,Grupo Premier SL,Mayorista,Mid-Market,Retail,United States,AMERICAS,Houston,2022-07-03,224983,Micro/Pequeña
+5380,Grupo Fresco LLC,Convenience,Mid-Market,E-commerce,Netherlands,EMEA,The Hague,2025-06-16,289044,Micro/Pequeña
+5381,Grupo Sabores Pty Ltd,Convenience,Mid-Market,Retail,United Arab Emirates,EMEA,Sharjah,2022-06-10,232139,Micro/Pequeña
+5382,Tiendas Express SL,Mayorista,SMB,Retail,South Korea,APAC,Busan,2021-01-29,103317,Micro/Pequeña
+5383,Cadenas Estrella Pty Ltd,Convenience,Mid-Market,Distribuidor,Brazil,AMERICAS,Curitiba,2023-06-13,227838,Micro/Pequeña
+5384,Distribuidora Express Pty Ltd,E-commerce,SMB,E-commerce,Singapore,APAC,Singapore,2022-10-27,144786,Micro/Pequeña
+5385,Alimentos Express SPA,Convenience,SMB,E-commerce,Argentina,AMERICAS,Rosario,2021-01-26,180358,Micro/Pequeña
+5386,Delicias Express BV,HORECA,Enterprise,Retail,Mexico,AMERICAS,Puebla,2025-06-26,218114,Micro/Pequeña
+5387,Grupo Select S.A.S.,HORECA,SMB,Directo,China,APAC,Guangzhou,2024-11-25,215407,Micro/Pequeña
+5388,Delicias Estrella SPA,Mayorista,SMB,Distribuidor,Brazil,AMERICAS,Rio de Janeiro,2021-06-20,186049,Micro/Pequeña
+5389,Distribuidora Sabores LLC,Supermercado,Mid-Market,Directo,France,EMEA,Toulouse,2022-04-18,168132,Micro/Pequeña
+5390,Mayorista Global SPA,HORECA,SMB,Distribuidor,China,APAC,Chengdu,2024-06-25,463514,Micro/Pequeña
+5391,Grupo Estrella Pty Ltd,HORECA,SMB,Distribuidor,South Africa,EMEA,Port Elizabeth,2024-07-29,189007,Micro/Pequeña
+5392,Distribuidora Pacífico SL,E-commerce,SMB,Directo,Brazil,AMERICAS,Belo Horizonte,2022-04-08,152252,Micro/Pequeña
+5393,Cadenas Premier SL,E-commerce,Mid-Market,Distribuidor,Germany,EMEA,Hamburg,2022-04-19,197860,Micro/Pequeña
+5394,Grupo Andes GmbH,E-commerce,Mid-Market,Retail,United Arab Emirates,EMEA,Dubai,2024-12-12,184035,Micro/Pequeña
+5395,Distribuidora Pacífico LLC,Supermercado,SMB,E-commerce,Canada,AMERICAS,Toronto,2023-09-16,216632,Micro/Pequeña
+5396,Grupo Select SPA,HORECA,SMB,Distribuidor,China,APAC,Beijing,2024-04-10,178631,Micro/Pequeña
+5397,Alimentos Express SPA,E-commerce,SMB,Distribuidor,South Africa,EMEA,Cape Town,2024-05-30,99699,Micro/Pequeña
+5398,Delicias Express SPA,Convenience,SMB,Retail,United States,AMERICAS,Miami,2025-02-18,210443,Micro/Pequeña
+5399,Distribuidora Fresco S.A.S.,Convenience,SMB,E-commerce,United States,AMERICAS,Los Angeles,2023-03-24,112638,Micro/Pequeña
+5400,Súper Premier S.A.S.,Mayorista,Mid-Market,E-commerce,Japan,APAC,Osaka,2023-04-21,486925,Micro/Pequeña
+5401,Delicias Express SPA,HORECA,Mid-Market,E-commerce,United Kingdom,EMEA,Leeds,2021-06-07,155433,Micro/Pequeña
+5402,Mayorista Fresco Ltd.,Mayorista,SMB,E-commerce,South Korea,APAC,Seoul,2023-09-09,68809,Micro/Pequeña
+5403,Alimentos Global S.A.S.,HORECA,Mid-Market,Directo,New Zealand,APAC,Christchurch,2025-04-12,143714,Micro/Pequeña
+5404,Grupo Pacífico BV,Supermercado,SMB,Distribuidor,Peru,AMERICAS,Trujillo,2022-07-20,98085,Micro/Pequeña
+5405,Delicias Express SPA,HORECA,SMB,Distribuidor,Italy,EMEA,Turin,2020-12-20,271522,Micro/Pequeña
+5406,Cadenas Pacífico Pty Ltd,HORECA,Enterprise,Distribuidor,Chile,AMERICAS,La Serena,2023-08-30,44679,Micro/Pequeña
+5407,Mayorista Fresco S.A.,Convenience,SMB,E-commerce,Germany,EMEA,Munich,2023-02-25,109461,Micro/Pequeña
+5408,Súper Express BV,E-commerce,SMB,Distribuidor,Spain,EMEA,Madrid,2022-06-17,171432,Micro/Pequeña
+5409,Mercados Premier Pty Ltd,E-commerce,SMB,Retail,China,APAC,Guangzhou,2022-03-01,138609,Micro/Pequeña
+5410,Súper Sabores S.A.,HORECA,SMB,Directo,Chile,AMERICAS,Santiago,2021-06-06,206882,Micro/Pequeña
+5411,Alimentos Premier Pty Ltd,HORECA,Mid-Market,E-commerce,United Kingdom,EMEA,Manchester,2021-01-10,224073,Micro/Pequeña
+5412,Tiendas Select SL,Supermercado,SMB,Directo,Japan,APAC,Fukuoka,2025-03-01,84031,Micro/Pequeña
+5413,Mercados Andes LLC,E-commerce,SMB,Distribuidor,Japan,APAC,Tokyo,2024-09-03,204080,Micro/Pequeña
+5414,Grupo Andes Pty Ltd,E-commerce,Mid-Market,E-commerce,Germany,EMEA,Berlin,2021-05-18,512306,Micro/Pequeña
+5415,Delicias Express Ltd.,Convenience,SMB,E-commerce,Brazil,AMERICAS,Rio de Janeiro,2024-04-13,465434,Micro/Pequeña
+5416,Comercial Fresco SL,Convenience,SMB,Distribuidor,India,APAC,Delhi,2022-12-04,222183,Micro/Pequeña
+5417,Grupo Sabores GmbH,HORECA,SMB,Distribuidor,Japan,APAC,Yokohama,2024-08-26,81084,Micro/Pequeña
+5418,Alimentos Express S.A.,HORECA,Mid-Market,Directo,South Korea,APAC,Incheon,2024-08-17,643048,Micro/Pequeña
+5419,Alimentos Global LLC,Convenience,SMB,Distribuidor,United Kingdom,EMEA,Manchester,2021-07-20,124300,Micro/Pequeña
+5420,Delicias Sabores SPA,E-commerce,Mid-Market,Distribuidor,New Zealand,APAC,Hamilton,2021-06-01,381020,Micro/Pequeña
+5421,Mercados Select GmbH,Supermercado,Enterprise,Directo,Italy,EMEA,Turin,2021-09-28,273610,Micro/Pequeña
+5422,Grupo Fresco S.A.,E-commerce,SMB,Retail,Singapore,APAC,Singapore,2025-02-14,105406,Micro/Pequeña
+5423,Distribuidora Select SPA,E-commerce,SMB,E-commerce,Indonesia,APAC,Jakarta,2022-10-12,220951,Micro/Pequeña
+5424,Tiendas Global GmbH,Convenience,SMB,Retail,Colombia,AMERICAS,Barranquilla,2024-02-02,58060,Micro/Pequeña
+5425,Delicias Premier SL,HORECA,SMB,Distribuidor,France,EMEA,Nice,2023-02-23,152850,Micro/Pequeña
+5426,Mayorista Estrella S.A.S.,Supermercado,SMB,Directo,New Zealand,APAC,Auckland,2025-09-14,333100,Micro/Pequeña
+5427,Mercados Atlántico Ltd.,E-commerce,SMB,Directo,Chile,AMERICAS,La Serena,2024-02-05,173530,Micro/Pequeña
+5428,Distribuidora Global GmbH,Convenience,SMB,E-commerce,Australia,APAC,Brisbane,2023-03-13,253338,Micro/Pequeña
+5429,Mercados Sabores LLC,Convenience,Mid-Market,Directo,Mexico,AMERICAS,Monterrey,2025-06-02,82031,Micro/Pequeña
+5430,Súper Premier S.A.S.,Supermercado,SMB,Directo,Netherlands,EMEA,Amsterdam,2022-01-26,188602,Micro/Pequeña
+5431,Comercial Estrella SL,Convenience,Mid-Market,Retail,Argentina,AMERICAS,La Plata,2025-02-05,301404,Micro/Pequeña
+5432,Distribuidora Atlántico SPA,Convenience,SMB,Retail,Brazil,AMERICAS,Brasília,2021-11-22,394604,Micro/Pequeña
+5433,Grupo Sabores Ltd.,Supermercado,Mid-Market,E-commerce,Mexico,AMERICAS,Ciudad de México,2024-08-29,240758,Micro/Pequeña
+5434,Cadenas Fresco S.A.,Convenience,SMB,Directo,Italy,EMEA,Milan,2022-09-04,736098,Micro/Pequeña
+5435,Súper Pacífico SPA,E-commerce,Mid-Market,E-commerce,India,APAC,Delhi,2023-04-05,369744,Micro/Pequeña
+5436,Distribuidora Pacífico S.A.S.,Convenience,Mid-Market,Directo,India,APAC,Hyderabad,2023-06-30,139338,Micro/Pequeña
+5437,Grupo Pacífico LLC,Mayorista,Mid-Market,Retail,South Korea,APAC,Daegu,2022-11-15,69552,Micro/Pequeña
+5438,Comercial Sabores LLC,Convenience,SMB,E-commerce,United Kingdom,EMEA,London,2023-03-22,854260,Micro/Pequeña
+5439,Mercados Sabores S.A.,HORECA,SMB,Distribuidor,China,APAC,Chengdu,2023-08-28,120954,Micro/Pequeña
+5440,Súper Premier S.A.S.,E-commerce,SMB,Directo,Peru,AMERICAS,Cusco,2020-11-24,250967,Micro/Pequeña
+5441,Alimentos Express SPA,Mayorista,SMB,E-commerce,China,APAC,Shanghai,2021-04-12,358802,Micro/Pequeña
+5442,Distribuidora Estrella S.A.S.,Convenience,SMB,Retail,Spain,EMEA,Bilbao,2020-12-04,167142,Micro/Pequeña
+5443,Comercial Express BV,Convenience,SMB,Directo,United States,AMERICAS,Chicago,2025-08-12,177020,Micro/Pequeña
+5444,Mercados Andes BV,E-commerce,SMB,Retail,Germany,EMEA,Cologne,2022-05-04,135921,Micro/Pequeña
+5445,Distribuidora Sabores S.A.S.,Convenience,Mid-Market,E-commerce,Japan,APAC,Fukuoka,2025-04-10,50614,Micro/Pequeña
+5446,Mercados Fresco S.A.S.,Convenience,SMB,E-commerce,China,APAC,Beijing,2025-08-23,44133,Micro/Pequeña
+5447,Súper Andes SPA,Convenience,SMB,Directo,Germany,EMEA,Frankfurt,2024-04-02,86584,Micro/Pequeña
+5448,Tiendas Pacífico S.A.S.,HORECA,SMB,Directo,Brazil,AMERICAS,Brasília,2021-05-14,190444,Micro/Pequeña
+5449,Mayorista Global BV,Supermercado,SMB,Distribuidor,United States,AMERICAS,Los Angeles,2022-08-02,338733,Micro/Pequeña
+5450,Alimentos Sabores S.A.S.,Convenience,SMB,E-commerce,China,APAC,Shenzhen,2020-11-17,51892,Micro/Pequeña
+5451,Cadenas Andes GmbH,E-commerce,SMB,E-commerce,United States,AMERICAS,Chicago,2022-03-26,108995,Micro/Pequeña
+5452,Cadenas Global S.A.,E-commerce,SMB,Retail,Singapore,APAC,Singapore,2021-02-22,457521,Micro/Pequeña
+5453,Alimentos Sabores S.A.S.,Convenience,Mid-Market,E-commerce,United Arab Emirates,EMEA,Al Ain,2023-05-03,427651,Micro/Pequeña
+5454,Comercial Estrella LLC,Convenience,Mid-Market,Directo,South Korea,APAC,Seoul,2025-06-08,204160,Micro/Pequeña
+5455,Alimentos Pacífico S.A.,Mayorista,SMB,Retail,Canada,AMERICAS,Calgary,2024-11-02,132714,Micro/Pequeña
+5456,Súper Express SL,Convenience,SMB,E-commerce,Japan,APAC,Nagoya,2024-08-31,279341,Micro/Pequeña
+5457,Distribuidora Select S.A.,HORECA,SMB,E-commerce,United Kingdom,EMEA,London,2025-05-09,22159,Micro/Pequeña
+5458,Mercados Andes Pty Ltd,HORECA,SMB,Directo,Chile,AMERICAS,Valparaíso,2022-07-05,211503,Micro/Pequeña
+5459,Cadenas Premier S.A.,Mayorista,SMB,Directo,Germany,EMEA,Hamburg,2022-04-12,153155,Micro/Pequeña
+5460,Delicias Atlántico Pty Ltd,Mayorista,SMB,E-commerce,Spain,EMEA,Barcelona,2021-09-04,117313,Micro/Pequeña
+5461,Cadenas Atlántico Ltd.,E-commerce,Enterprise,Distribuidor,Spain,EMEA,Bilbao,2022-01-28,207430,Micro/Pequeña
+5462,Cadenas Global S.A.,Supermercado,SMB,Distribuidor,United States,AMERICAS,Houston,2022-11-17,37548,Micro/Pequeña
+5463,Distribuidora Atlántico BV,E-commerce,Mid-Market,E-commerce,France,EMEA,Paris,2022-03-15,194448,Micro/Pequeña
+5464,Alimentos Sabores S.A.S.,E-commerce,SMB,Directo,Peru,AMERICAS,Cusco,2021-01-13,65673,Micro/Pequeña
+5465,Grupo Premier S.A.S.,HORECA,Mid-Market,Retail,Canada,AMERICAS,Vancouver,2023-10-30,56454,Micro/Pequeña
+5466,Mercados Andes S.A.,HORECA,Mid-Market,Distribuidor,South Korea,APAC,Seoul,2025-04-04,267011,Micro/Pequeña
+5467,Tiendas Global SPA,Convenience,SMB,E-commerce,Netherlands,EMEA,Rotterdam,2021-11-25,321004,Micro/Pequeña
+5468,Tiendas Atlántico S.A.S.,Mayorista,Mid-Market,Retail,Singapore,APAC,Singapore,2024-01-05,113378,Micro/Pequeña
+5469,Alimentos Andes Ltd.,HORECA,Enterprise,Directo,Colombia,AMERICAS,Medellín,2023-01-21,167874,Micro/Pequeña
+5470,Distribuidora Select SL,Mayorista,SMB,Retail,South Africa,EMEA,Pretoria,2022-11-07,180669,Micro/Pequeña
+5471,Tiendas Andes S.A.S.,Mayorista,SMB,Retail,Colombia,AMERICAS,Barranquilla,2024-05-19,116497,Micro/Pequeña
+5472,Súper Global Ltd.,HORECA,Enterprise,Directo,Chile,AMERICAS,Concepción,2023-06-02,186028,Micro/Pequeña
+5473,Cadenas Estrella GmbH,Mayorista,Mid-Market,Retail,Mexico,AMERICAS,Guadalajara,2024-12-14,87012,Micro/Pequeña
+5474,Mayorista Select BV,Supermercado,Enterprise,Retail,United Kingdom,EMEA,Manchester,2022-04-25,55208,Micro/Pequeña
+5475,Alimentos Andes S.A.,E-commerce,SMB,Directo,Peru,AMERICAS,Lima,2023-03-12,231515,Micro/Pequeña
+5476,Mercados Global S.A.S.,Convenience,Mid-Market,Distribuidor,Canada,AMERICAS,Vancouver,2025-04-18,84378,Micro/Pequeña
+5477,Comercial Andes LLC,Mayorista,Mid-Market,Directo,South Korea,APAC,Daejeon,2021-12-21,255502,Micro/Pequeña
+5478,Grupo Andes S.A.,Convenience,SMB,Directo,Australia,APAC,Perth,2023-11-17,344952,Micro/Pequeña
+5479,Mercados Premier S.A.,Convenience,SMB,Retail,South Africa,EMEA,Johannesburg,2022-05-18,145107,Micro/Pequeña
+5480,Súper Pacífico GmbH,Convenience,Mid-Market,E-commerce,Italy,EMEA,Turin,2022-04-23,151449,Micro/Pequeña
+5481,Delicias Fresco LLC,Convenience,SMB,Directo,United Kingdom,EMEA,Leeds,2021-06-07,159730,Micro/Pequeña
+5482,Cadenas Premier S.A.,E-commerce,Mid-Market,Retail,Australia,APAC,Brisbane,2023-09-03,122832,Micro/Pequeña
+5483,Mercados Atlántico BV,E-commerce,Mid-Market,Distribuidor,Mexico,AMERICAS,Monterrey,2023-07-08,197861,Micro/Pequeña
+5484,Grupo Premier BV,Supermercado,Mid-Market,Retail,Peru,AMERICAS,Chiclayo,2022-02-13,75908,Micro/Pequeña
+5485,Mercados Sabores Ltd.,HORECA,Mid-Market,E-commerce,United Arab Emirates,EMEA,Sharjah,2021-04-04,509807,Micro/Pequeña
+5486,Comercial Sabores S.A.,HORECA,SMB,Distribuidor,United States,AMERICAS,Chicago,2022-12-11,52605,Micro/Pequeña
+5487,Alimentos Andes LLC,Mayorista,Mid-Market,Distribuidor,United Arab Emirates,EMEA,Al Ain,2022-08-30,312295,Micro/Pequeña
+5488,Súper Fresco SPA,Mayorista,Mid-Market,Directo,New Zealand,APAC,Wellington,2024-02-09,135485,Micro/Pequeña
+5489,Delicias Global SL,Convenience,SMB,Distribuidor,Spain,EMEA,Barcelona,2021-03-27,114076,Micro/Pequeña
+5490,Delicias Atlántico Pty Ltd,Mayorista,SMB,Distribuidor,South Korea,APAC,Seoul,2024-05-10,150532,Micro/Pequeña
+5491,Comercial Andes S.A.,Convenience,Enterprise,Retail,Japan,APAC,Yokohama,2024-08-15,278582,Micro/Pequeña
+5492,Cadenas Premier S.A.,Convenience,Mid-Market,Directo,Peru,AMERICAS,Chiclayo,2023-05-19,130132,Micro/Pequeña
+5493,Grupo Pacífico SL,Convenience,SMB,Distribuidor,France,EMEA,Nice,2024-06-18,316071,Micro/Pequeña
+5494,Distribuidora Select SL,Convenience,SMB,Distribuidor,Canada,AMERICAS,Toronto,2021-02-10,415268,Micro/Pequeña
+5495,Grupo Sabores SL,E-commerce,SMB,Directo,Mexico,AMERICAS,Monterrey,2023-06-11,494084,Micro/Pequeña
+5496,Grupo Pacífico BV,E-commerce,SMB,Retail,Argentina,AMERICAS,Córdoba,2021-10-06,104060,Micro/Pequeña
+5497,Mercados Sabores GmbH,Convenience,SMB,Distribuidor,Singapore,APAC,Singapore,2022-03-05,64462,Micro/Pequeña
+5498,Delicias Estrella Ltd.,Supermercado,Mid-Market,Retail,Argentina,AMERICAS,Córdoba,2021-03-15,395704,Micro/Pequeña
+5499,Delicias Andes Pty Ltd,HORECA,SMB,Distribuidor,India,APAC,Bengaluru,2025-06-23,265246,Micro/Pequeña
+5500,Grupo Global Ltd.,Supermercado,Mid-Market,Distribuidor,Argentina,AMERICAS,Rosario,2023-06-23,173290,Micro/Pequeña
+5501,Comercial Sabores LLC,Mayorista,SMB,Retail,Australia,APAC,Sydney,2020-11-17,71184,Micro/Pequeña
+5502,Distribuidora Estrella S.A.,Mayorista,Mid-Market,E-commerce,Peru,AMERICAS,Lima,2023-02-15,507406,Micro/Pequeña
+5503,Mercados Premier SPA,E-commerce,Mid-Market,Distribuidor,Italy,EMEA,Turin,2024-07-16,204350,Micro/Pequeña
+5504,Mayorista Fresco LLC,E-commerce,SMB,Directo,Spain,EMEA,Bilbao,2024-08-05,309167,Micro/Pequeña
+5505,Tiendas Estrella SL,Supermercado,SMB,Directo,Chile,AMERICAS,La Serena,2024-08-13,145535,Micro/Pequeña
+5506,Alimentos Express Ltd.,Supermercado,SMB,E-commerce,United Kingdom,EMEA,London,2023-10-02,69416,Micro/Pequeña
+5507,Grupo Fresco Pty Ltd,HORECA,SMB,Directo,Indonesia,APAC,Jakarta,2023-07-22,116141,Micro/Pequeña
+5508,Delicias Express Ltd.,E-commerce,SMB,Distribuidor,Singapore,APAC,Singapore,2023-01-26,88485,Micro/Pequeña
+5509,Súper Express BV,Mayorista,SMB,Distribuidor,Canada,AMERICAS,Toronto,2023-08-27,81716,Micro/Pequeña
+5510,Tiendas Atlántico S.A.S.,Mayorista,SMB,E-commerce,Indonesia,APAC,Bekasi,2021-02-17,309533,Micro/Pequeña
+5511,Alimentos Estrella SL,HORECA,Mid-Market,Retail,Canada,AMERICAS,Calgary,2024-02-05,54211,Micro/Pequeña
+5512,Delicias Premier LLC,Supermercado,SMB,E-commerce,United States,AMERICAS,Houston,2021-12-17,77571,Micro/Pequeña
+5513,Tiendas Andes Pty Ltd,Convenience,Mid-Market,Distribuidor,Brazil,AMERICAS,São Paulo,2022-10-19,170112,Micro/Pequeña
+5514,Mayorista Sabores S.A.S.,E-commerce,SMB,Retail,Brazil,AMERICAS,Belo Horizonte,2021-04-23,316240,Micro/Pequeña
+5515,Grupo Express SL,E-commerce,SMB,Distribuidor,Australia,APAC,Adelaide,2023-02-07,102387,Micro/Pequeña
+5516,Mayorista Premier GmbH,Supermercado,Enterprise,E-commerce,Chile,AMERICAS,La Serena,2021-09-01,227271,Micro/Pequeña
+5517,Alimentos Andes S.A.S.,HORECA,SMB,Directo,Peru,AMERICAS,Trujillo,2025-04-28,33062,Micro/Pequeña
+5518,Delicias Atlántico BV,HORECA,Mid-Market,Retail,New Zealand,APAC,Christchurch,2022-08-01,967270,Micro/Pequeña
+5519,Cadenas Premier LLC,HORECA,Mid-Market,Retail,Canada,AMERICAS,Calgary,2025-09-06,217322,Micro/Pequeña
+5520,Comercial Select BV,Supermercado,SMB,Retail,United Arab Emirates,EMEA,Sharjah,2021-03-04,68138,Micro/Pequeña
+5521,Mayorista Pacífico Ltd.,Convenience,Mid-Market,Directo,South Korea,APAC,Daejeon,2025-07-28,100204,Micro/Pequeña
+5522,Mercados Andes SPA,Convenience,Mid-Market,Directo,Colombia,AMERICAS,Medellín,2021-03-25,581694,Micro/Pequeña
+5523,Grupo Andes S.A.S.,HORECA,SMB,E-commerce,Colombia,AMERICAS,Medellín,2021-01-20,91150,Micro/Pequeña
+5524,Tiendas Select Pty Ltd,E-commerce,SMB,E-commerce,Italy,EMEA,Bologna,2021-09-14,70875,Micro/Pequeña
+5525,Distribuidora Express Ltd.,HORECA,Mid-Market,Retail,United States,AMERICAS,Miami,2022-04-15,202172,Micro/Pequeña
+5526,Distribuidora Fresco S.A.S.,HORECA,SMB,Directo,Argentina,AMERICAS,La Plata,2023-11-25,383543,Micro/Pequeña
+5527,Tiendas Express Pty Ltd,Mayorista,SMB,Retail,Germany,EMEA,Cologne,2023-12-06,507056,Micro/Pequeña
+5528,Alimentos Sabores SPA,E-commerce,SMB,Directo,South Korea,APAC,Daejeon,2022-09-11,153001,Micro/Pequeña
+5529,Comercial Express SL,HORECA,Enterprise,Retail,Argentina,AMERICAS,La Plata,2024-12-27,990333,Micro/Pequeña
+5530,Tiendas Global S.A.,Supermercado,Mid-Market,Retail,Singapore,APAC,Singapore,2021-05-22,526702,Micro/Pequeña
+5531,Mayorista Andes LLC,Mayorista,Mid-Market,E-commerce,France,EMEA,Marseille,2022-12-22,110468,Micro/Pequeña
+5532,Tiendas Express S.A.S.,E-commerce,SMB,E-commerce,Argentina,AMERICAS,Rosario,2024-11-18,201164,Micro/Pequeña
+5533,Mayorista Select SL,Convenience,SMB,Retail,Colombia,AMERICAS,Barranquilla,2022-06-13,111982,Micro/Pequeña
+5534,Tiendas Select SPA,Convenience,Mid-Market,Directo,Canada,AMERICAS,Ottawa,2025-08-11,108317,Micro/Pequeña
+5535,Alimentos Atlántico LLC,HORECA,SMB,Directo,Argentina,AMERICAS,La Plata,2024-07-18,79991,Micro/Pequeña
+5536,Comercial Global LLC,Supermercado,Mid-Market,Retail,Canada,AMERICAS,Vancouver,2024-03-04,229892,Micro/Pequeña
+5537,Distribuidora Estrella LLC,E-commerce,SMB,Retail,United Kingdom,EMEA,Birmingham,2025-04-09,319906,Micro/Pequeña
+5538,Alimentos Premier BV,HORECA,SMB,Retail,Spain,EMEA,Seville,2022-04-11,531121,Micro/Pequeña
+5539,Distribuidora Sabores S.A.,Convenience,SMB,E-commerce,Spain,EMEA,Valencia,2025-07-20,299360,Micro/Pequeña
+5540,Súper Atlántico LLC,Convenience,SMB,Distribuidor,Italy,EMEA,Rome,2022-07-20,524814,Micro/Pequeña
+5541,Comercial Premier Ltd.,HORECA,SMB,Directo,United Kingdom,EMEA,Leeds,2022-03-08,218231,Micro/Pequeña
+5542,Súper Sabores GmbH,HORECA,SMB,Directo,Australia,APAC,Melbourne,2021-09-11,81349,Micro/Pequeña
+5543,Grupo Premier GmbH,E-commerce,SMB,Retail,Singapore,APAC,Singapore,2024-06-27,252859,Micro/Pequeña
+5544,Delicias Andes S.A.,Mayorista,SMB,Retail,Colombia,AMERICAS,Barranquilla,2025-07-23,97258,Micro/Pequeña
+5545,Tiendas Andes Pty Ltd,HORECA,Mid-Market,E-commerce,China,APAC,Shenzhen,2023-01-10,386646,Micro/Pequeña
+5546,Tiendas Sabores GmbH,Mayorista,SMB,E-commerce,Mexico,AMERICAS,Monterrey,2021-06-03,112001,Micro/Pequeña
+5547,Comercial Fresco SPA,HORECA,SMB,Distribuidor,Colombia,AMERICAS,Medellín,2021-06-28,60778,Micro/Pequeña
+5548,Mayorista Sabores GmbH,Convenience,Mid-Market,Directo,New Zealand,APAC,Christchurch,2022-03-24,380472,Micro/Pequeña
+5549,Delicias Fresco LLC,E-commerce,SMB,Directo,Netherlands,EMEA,Eindhoven,2024-08-06,179728,Micro/Pequeña
+5550,Grupo Select GmbH,HORECA,SMB,Retail,France,EMEA,Lyon,2020-11-14,200513,Micro/Pequeña
+5551,Distribuidora Premier Ltd.,Convenience,SMB,E-commerce,Chile,AMERICAS,Antofagasta,2021-07-15,328190,Micro/Pequeña
+5552,Grupo Andes LLC,HORECA,Mid-Market,Distribuidor,Indonesia,APAC,Bandung,2021-02-11,132778,Micro/Pequeña
+5553,Grupo Global GmbH,Mayorista,SMB,Retail,Spain,EMEA,Barcelona,2024-09-20,122335,Micro/Pequeña
+5554,Mayorista Estrella S.A.S.,E-commerce,SMB,Directo,South Korea,APAC,Incheon,2023-08-17,45010,Micro/Pequeña
+5555,Mercados Select GmbH,HORECA,SMB,Directo,United Arab Emirates,EMEA,Abu Dhabi,2021-10-16,232255,Micro/Pequeña
+5556,Súper Global SPA,Convenience,Enterprise,Distribuidor,Netherlands,EMEA,Amsterdam,2021-08-18,292268,Micro/Pequeña
+5557,Alimentos Andes Pty Ltd,Convenience,SMB,E-commerce,South Korea,APAC,Daegu,2024-10-09,166356,Micro/Pequeña
+5558,Comercial Premier GmbH,Mayorista,SMB,Directo,France,EMEA,Lyon,2025-01-15,172349,Micro/Pequeña
+5559,Mayorista Andes Ltd.,HORECA,SMB,Distribuidor,Colombia,AMERICAS,Medellín,2022-04-25,151869,Micro/Pequeña
+5560,Mercados Premier SPA,E-commerce,SMB,Retail,India,APAC,Hyderabad,2021-08-22,242294,Micro/Pequeña
+5561,Grupo Estrella SL,HORECA,SMB,Distribuidor,United States,AMERICAS,New York,2025-07-05,247636,Micro/Pequeña
+5562,Súper Atlántico SL,Supermercado,SMB,Directo,China,APAC,Beijing,2021-01-21,236938,Micro/Pequeña
+5563,Cadenas Fresco GmbH,Supermercado,SMB,Retail,Germany,EMEA,Munich,2020-10-20,86774,Micro/Pequeña
+5564,Tiendas Premier BV,Supermercado,Enterprise,E-commerce,Chile,AMERICAS,Santiago,2023-07-16,41011,Micro/Pequeña
+5565,Alimentos Global Pty Ltd,Mayorista,Mid-Market,Retail,India,APAC,Chennai,2023-06-06,139696,Micro/Pequeña
+5566,Comercial Atlántico LLC,Convenience,Mid-Market,Retail,Spain,EMEA,Barcelona,2023-06-17,113393,Micro/Pequeña
+5567,Delicias Select Ltd.,Convenience,Enterprise,Directo,Indonesia,APAC,Surabaya,2023-03-29,312463,Micro/Pequeña
+5568,Tiendas Select S.A.,Supermercado,SMB,Retail,Brazil,AMERICAS,Belo Horizonte,2022-08-02,156003,Micro/Pequeña
+5569,Comercial Andes SPA,Supermercado,SMB,Directo,India,APAC,Mumbai,2022-09-09,77949,Micro/Pequeña
+5570,Mayorista Pacífico LLC,Supermercado,Enterprise,E-commerce,South Africa,EMEA,Pretoria,2022-11-15,154917,Micro/Pequeña
+5571,Distribuidora Select GmbH,Mayorista,SMB,Retail,Singapore,APAC,Singapore,2023-05-24,228788,Micro/Pequeña
+5572,Distribuidora Select S.A.S.,Convenience,Mid-Market,Retail,India,APAC,Chennai,2023-01-01,198453,Micro/Pequeña
+5573,Súper Fresco LLC,Supermercado,SMB,Retail,Germany,EMEA,Berlin,2025-01-05,93405,Micro/Pequeña
+5574,Mercados Sabores Ltd.,Convenience,Mid-Market,E-commerce,United Kingdom,EMEA,Glasgow,2023-11-23,140167,Micro/Pequeña
+5575,Mayorista Global LLC,E-commerce,SMB,Distribuidor,Canada,AMERICAS,Ottawa,2023-10-27,462086,Micro/Pequeña
+5576,Delicias Premier Ltd.,Supermercado,SMB,Directo,United States,AMERICAS,New York,2022-10-02,107050,Micro/Pequeña
+5577,Tiendas Atlántico Pty Ltd,Supermercado,SMB,Directo,Mexico,AMERICAS,Querétaro,2025-04-20,48113,Micro/Pequeña
+5578,Distribuidora Pacífico S.A.,E-commerce,SMB,Directo,Germany,EMEA,Hamburg,2025-03-10,94955,Micro/Pequeña
+5579,Distribuidora Andes S.A.,Mayorista,Mid-Market,Retail,Germany,EMEA,Hamburg,2024-01-16,109939,Micro/Pequeña
+5580,Grupo Premier GmbH,Convenience,SMB,E-commerce,United States,AMERICAS,Los Angeles,2021-03-22,97430,Micro/Pequeña
+5581,Alimentos Andes SPA,Mayorista,SMB,E-commerce,Indonesia,APAC,Jakarta,2022-04-20,96731,Micro/Pequeña
+5582,Mayorista Express Ltd.,Mayorista,Mid-Market,Retail,Italy,EMEA,Turin,2025-05-15,226255,Micro/Pequeña
+5583,Distribuidora Express Pty Ltd,Supermercado,Mid-Market,Distribuidor,Brazil,AMERICAS,Rio de Janeiro,2020-12-24,271326,Micro/Pequeña
+5584,Grupo Fresco S.A.,Convenience,SMB,Retail,South Korea,APAC,Daegu,2024-05-21,71748,Micro/Pequeña
+5585,Distribuidora Express Pty Ltd,E-commerce,Mid-Market,Retail,New Zealand,APAC,Wellington,2020-11-16,46102,Micro/Pequeña
+5586,Comercial Select LLC,Mayorista,SMB,E-commerce,Canada,AMERICAS,Toronto,2021-02-20,159384,Micro/Pequeña
+5587,Mercados Atlántico Pty Ltd,HORECA,SMB,Directo,New Zealand,APAC,Christchurch,2025-01-13,144059,Micro/Pequeña
+5588,Comercial Pacífico BV,Convenience,Mid-Market,Directo,Spain,EMEA,Seville,2023-11-25,111038,Micro/Pequeña
+5589,Mayorista Global LLC,Convenience,SMB,Directo,United Arab Emirates,EMEA,Ajman,2025-07-13,214113,Micro/Pequeña
+5590,Cadenas Express SPA,Supermercado,SMB,Distribuidor,France,EMEA,Marseille,2025-01-17,70536,Micro/Pequeña
+5591,Delicias Premier S.A.S.,E-commerce,SMB,Retail,Peru,AMERICAS,Lima,2023-11-14,233045,Micro/Pequeña
+5592,Mayorista Estrella S.A.S.,Mayorista,SMB,Directo,United Arab Emirates,EMEA,Ajman,2022-12-26,288163,Micro/Pequeña
+5593,Distribuidora Fresco GmbH,Supermercado,SMB,Directo,Italy,EMEA,Turin,2020-10-20,65144,Micro/Pequeña
+5594,Grupo Global S.A.,Convenience,SMB,Retail,China,APAC,Chengdu,2024-04-24,119336,Micro/Pequeña
+5595,Grupo Premier S.A.S.,Mayorista,Mid-Market,Retail,Peru,AMERICAS,Cusco,2023-09-03,87608,Micro/Pequeña
+5596,Grupo Sabores BV,Supermercado,Mid-Market,E-commerce,Brazil,AMERICAS,Rio de Janeiro,2020-11-24,88223,Micro/Pequeña
+5597,Alimentos Premier Ltd.,Supermercado,Mid-Market,Directo,China,APAC,Shenzhen,2024-08-15,33075,Micro/Pequeña
+5598,Delicias Atlántico LLC,Supermercado,SMB,E-commerce,Singapore,APAC,Singapore,2025-03-08,101890,Micro/Pequeña
+5599,Súper Global S.A.S.,Convenience,Mid-Market,Retail,Brazil,AMERICAS,Brasília,2024-02-22,337032,Micro/Pequeña
